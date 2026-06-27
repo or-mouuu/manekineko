@@ -1,28 +1,107 @@
+import Link from 'next/link'
+import { MOCK_PRODUCTS } from '@/lib/mock-data'
+import { getFirstProductImage } from '@/lib/images'
+import ProductCard from '@/components/ProductCard'
+
 export default function HomePage() {
+  const featured = MOCK_PRODUCTS.slice(0, 4)
+
   return (
-    <main>
+    <>
       {/* Hero */}
-      <section className="min-h-screen flex flex-col items-center justify-center bg-ink text-cream px-6 text-center">
-        <p className="text-sm tracking-widest text-gold mb-4">招財貓と日本の古道具</p>
-        <h1 className="font-serif text-5xl md:text-7xl font-semibold mb-6">招貓堂</h1>
-        <p className="text-warm text-lg max-w-md leading-relaxed">
-          精選招財貓、昭和骨董器物與手工製品，每一件都是時間留下的禮物。
-        </p>
-        <a
-          href="/shop"
-          className="mt-10 px-8 py-3 border border-gold text-gold hover:bg-gold hover:text-ink transition-colors text-sm tracking-wider"
-        >
-          瀏覽商品
-        </a>
+      <section className="min-h-[90vh] bg-ink flex flex-col items-center justify-center text-cream px-6 relative overflow-hidden">
+        <div
+          className="absolute inset-0 opacity-5 pointer-events-none"
+          style={{ backgroundImage: 'radial-gradient(circle at 50% 50%, #c9a84c 0%, transparent 70%)' }}
+        />
+        <div className="relative text-center max-w-2xl">
+          <p className="text-xs tracking-[0.4em] text-warm/50 mb-6">招財貓と日本の古道具</p>
+          <h1 className="font-serif text-5xl md:text-7xl tracking-[0.2em] mb-3 text-cream">
+            招貓堂
+          </h1>
+          <div className="w-12 h-px bg-gold mx-auto my-8" />
+          <p className="text-sm text-warm/60 tracking-wider leading-loose mb-12 max-w-md mx-auto">
+            蒐羅昭和時代的溫柔記憶。<br />
+            每一件都是獨一無二的原件。
+          </p>
+          <Link
+            href="/shop"
+            className="inline-block border border-gold text-cream text-xs tracking-[0.3em] px-10 py-4 hover:bg-gold hover:text-ink transition-colors"
+          >
+            瀏覽商品
+          </Link>
+        </div>
       </section>
 
-      {/* About teaser */}
-      <section className="py-24 px-6 max-w-2xl mx-auto text-center">
-        <h2 className="font-serif text-2xl mb-6 text-charcoal">關於招貓堂</h2>
-        <p className="text-charcoal leading-relaxed">
-          我們在日本各地的古物市場、窯場與家傳老店之間穿梭，尋找那些承載著昭和記憶、職人技藝，以及溫柔好意的器物。招貓堂不只是一家店，是一份對「美好物件應該流傳下去」的堅持。
-        </p>
+      {/* Featured products */}
+      <section className="max-w-6xl mx-auto px-6 py-20">
+        <div className="flex items-baseline justify-between mb-10">
+          <h2 className="font-serif text-xl tracking-widest">精選商品</h2>
+          <Link href="/shop" className="text-xs text-gold tracking-widest hover:underline">
+            查看全部 →
+          </Link>
+        </div>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-10">
+          {featured.map(product => (
+            <ProductCard
+              key={product.id}
+              product={product}
+              image={getFirstProductImage(product.imageFolder, 'sm')}
+            />
+          ))}
+        </div>
       </section>
-    </main>
+
+      {/* Category split */}
+      <section className="grid md:grid-cols-2">
+        <Link
+          href="/shop?cat=%E6%8B%9B%E8%B2%A1%E8%B2%93"
+          className="group relative overflow-hidden bg-ink min-h-64 flex items-end p-10"
+        >
+          <div className="relative z-10">
+            <p className="text-xs tracking-widest text-warm/50 mb-2">LUCKY CATS</p>
+            <p className="font-serif text-2xl md:text-3xl text-cream tracking-wider group-hover:text-gold transition-colors">
+              招財貓
+            </p>
+          </div>
+          <div className="absolute bottom-4 right-6 text-warm/20 font-serif text-8xl pointer-events-none select-none">
+            招
+          </div>
+        </Link>
+        <Link
+          href="/shop?cat=%E5%8F%A4%E9%81%93%E5%85%B7%E3%83%BB%E9%9B%9C%E8%B2%A8"
+          className="group relative overflow-hidden bg-charcoal min-h-64 flex items-end p-10"
+        >
+          <div className="relative z-10">
+            <p className="text-xs tracking-widest text-warm/50 mb-2">ANTIQUES</p>
+            <p className="font-serif text-2xl md:text-3xl text-cream tracking-wider group-hover:text-gold transition-colors">
+              古道具・雜貨
+            </p>
+          </div>
+          <div className="absolute bottom-4 right-6 text-warm/10 font-serif text-8xl pointer-events-none select-none">
+            古
+          </div>
+        </Link>
+      </section>
+
+      {/* About strip */}
+      <section className="bg-paper border-t border-warm">
+        <div className="max-w-2xl mx-auto px-6 py-20 text-center">
+          <p className="text-xs tracking-widest text-warm/50 mb-6">ABOUT</p>
+          <p className="font-serif text-xl md:text-2xl text-ink tracking-wider leading-loose mb-6">
+            昭和の温度を、<br className="md:hidden" />台灣の日常に。
+          </p>
+          <p className="text-sm text-charcoal/60 leading-loose mb-8 max-w-sm mx-auto">
+            招貓堂從一隻神情老實的昭和招財貓開始，蒐羅那些被時光慢慢磨圓、仍散發溫度的器物。
+          </p>
+          <Link
+            href="/about"
+            className="text-xs tracking-widest text-gold border-b border-gold/40 pb-0.5 hover:border-gold transition-colors"
+          >
+            閱讀我們的故事
+          </Link>
+        </div>
+      </section>
+    </>
   )
 }

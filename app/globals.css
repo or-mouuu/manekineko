@@ -2,19 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --color-ink: #1c1c1c;
-  --color-paper: #f4ede0;
-  --color-gold: #c9a84c;
-  --color-vermillion: #b83232;
-}
-
 html {
   font-family: var(--font-noto-sans-jp), sans-serif;
-  color: var(--color-ink);
-  background-color: var(--color-cream);
+  background-color: #faf6ef;
+  color: #1c1c1c;
 }
 
-h1, h2, h3 {
+h1, h2, h3, h4 {
   font-family: var(--font-noto-serif-jp), serif;
+}
+
+/* 確保 Next.js Image 元素不留白邊 */
+img {
+  display: block;
 }

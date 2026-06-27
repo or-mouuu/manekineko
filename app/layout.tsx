@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import { Noto_Serif_JP, Noto_Sans_JP } from 'next/font/google'
+import Header from '@/components/Header'
+import Footer from '@/components/Footer'
 import './globals.css'
 
 const notoSerifJP = Noto_Serif_JP({
@@ -29,7 +31,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="zh-TW" className={`${notoSerifJP.variable} ${notoSansJP.variable}`}>
-      <body className="bg-cream text-ink antialiased">{children}</body>
+      <body className="bg-cream text-ink antialiased">
+        <Header />
+        <div className="pt-16">{children}</div>
+        <Footer />
+      </body>
     </html>
   )
 }
