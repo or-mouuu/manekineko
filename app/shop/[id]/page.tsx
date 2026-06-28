@@ -5,6 +5,7 @@ import { MOCK_PRODUCTS, getProductById, getRelatedProducts } from '@/lib/mock-da
 import { getProductImages, getFirstProductImage } from '@/lib/images'
 import ProductCard from '@/components/ProductCard'
 import ProductGallery from '@/components/ProductGallery'
+import AddToCartButton from '@/components/AddToCartButton'
 
 interface PageProps {
   params: Promise<{ id: string }>
@@ -30,6 +31,7 @@ export default async function ProductPage({ params }: PageProps) {
   if (!product) notFound()
 
   const images = getProductImages(product.imageFolder, 'lg')
+  const firstImageSrc = getFirstProductImage(product.imageFolder, 'sm')?.webp ?? ''
   const related = getRelatedProducts(product, 4)
 
   return (
@@ -73,18 +75,9 @@ export default async function ProductPage({ params }: PageProps) {
           </div>
 
           {/* Stock */}
-          {product.stock === 'out' ? (
-            <div className="mb-6 px-4 py-3 bg-warm/30 text-charcoal/60 text-sm tracking-wider text-center">
-              此商品已售完
-            </div>
-          ) : (
-            <button
-              disabled
-              className="w-full mb-6 py-4 bg-ink text-cream font-serif tracking-widest text-sm hover:bg-charcoal transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
-            >
-              {product.stock === 'limited' ? '加入購物車（數量有限）' : '加入購物車'}
-            </button>
-          )}
+          <div className="mb-6">
+            <AddToCartButton product={product} imageSrc={firstImageSrc} />
+          </div>
 
           {product.stock === 'out' && (
             <p className="text-xs text-warm/60 text-center mb-6 tracking-wide">
