@@ -1,17 +1,19 @@
 import type { Metadata } from 'next'
 import ProductCard from '@/components/ProductCard'
-import { MOCK_PRODUCTS } from '@/lib/mock-data'
+import { fetchProducts } from '@/lib/content'
 import { getFirstProductImage } from '@/lib/images'
 import type { Category } from '@/lib/types'
+
+export const revalidate = 60   // Notion 更新後最多 60 秒生效
 
 export const metadata: Metadata = {
   title: '線上商店',
   description: '招財貓、昭和骨董器物與手工製品，每一件都是時間留下的禮物。',
 }
 
-const CATEGORIES: { value: string; label: string }[] = [
-  { value: '', label: '全部' },
-  { value: '招財貓', label: '招財貓' },
+const CATEGORIES = [
+  { value: '',           label: '全部' },
+  { value: '招財貓',     label: '招財貓' },
   { value: '古道具・雜貨', label: '古道具・雜貨' },
 ]
 
@@ -21,10 +23,7 @@ interface PageProps {
 
 export default async function ShopPage({ searchParams }: PageProps) {
   const { cat } = await searchParams
-
-  const products = cat
-    ? MOCK_PRODUCTS.filter(p => p.category === (cat as Category))
-    : MOCK_PRODUCTS
+  const products = await fetchProducts(cat as Category | undefined)
 
   return (
     <main className="min-h-screen">

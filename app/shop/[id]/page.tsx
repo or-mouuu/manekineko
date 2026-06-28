@@ -1,38 +1,41 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
-import { MOCK_PRODUCTS, getProductById, getRelatedProducts } from '@/lib/mock-data'
+import { fetchAllProductIds, fetchProduct, fetchProducts } from '@/lib/content'
 import { getProductImages, getFirstProductImage } from '@/lib/images'
 import ProductCard from '@/components/ProductCard'
 import ProductGallery from '@/components/ProductGallery'
 import AddToCartButton from '@/components/AddToCartButton'
+
+export const revalidate = 60   // Notion 更新後最多 60 秒生效
 
 interface PageProps {
   params: Promise<{ id: string }>
 }
 
 export async function generateStaticParams() {
-  return MOCK_PRODUCTS.map(p => ({ id: p.id }))
+  const ids = await fetchAllProductIds()
+  return ids.map(id => ({ id }))
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { id } = await params
-  const product = getProductById(id)
+  const product = await fetchProduct(id)
   if (!product) return {}
-  return {
-    title: product.name,
-    description: product.description,
-  }
+  return { title: product.name, description: product.description }
 }
 
 export default async function ProductPage({ params }: PageProps) {
   const { id } = await params
-  const product = getProductById(id)
+  const product = await fetchProduct(id)
   if (!product) notFound()
 
   const images = getProductImages(product.imageFolder, 'lg')
   const firstImageSrc = getFirstProductImage(product.imageFolder, 'sm')?.webp ?? ''
-  const related = getRelatedProducts(product, 4)
+
+  // 同分類其他商品
+  const allInCategory = await fetchProducts(product.category)
+  const related = allInCategory.filter(p => p.id !== product.id).slice(0, 4)
 
   return (
     <main className="min-h-screen">
@@ -50,7 +53,6 @@ export default async function ProductPage({ params }: PageProps) {
 
         {/* Info */}
         <div className="md:pt-4">
-          {/* Category tag */}
           <Link
             href={`/shop?cat=${encodeURIComponent(product.category)}`}
             className="text-xs tracking-widest text-warm/60 hover:text-gold transition-colors mb-3 block"
@@ -74,7 +76,6 @@ export default async function ProductPage({ params }: PageProps) {
             )}
           </div>
 
-          {/* Stock */}
           <div className="mb-6">
             <AddToCartButton product={product} imageSrc={firstImageSrc} />
           </div>
@@ -95,18 +96,12 @@ export default async function ProductPage({ params }: PageProps) {
               <dt className="text-warm/60 w-16 shrink-0">尺寸</dt>
               <dd className="text-charcoal">{product.size}</dd>
             </div>
-            <div className="flex gap-4">
-              <dt className="text-warm/60 w-16 shrink-0">商品 ID</dt>
-              <dd className="text-charcoal/60">{product.id}</dd>
-            </div>
           </dl>
 
-          {/* Description */}
           <div className="border-t border-warm mt-6 pt-6">
             <p className="text-sm leading-loose text-charcoal/80">{product.description}</p>
           </div>
 
-          {/* Notes */}
           <div className="mt-8 p-4 bg-warm/20 text-xs text-charcoal/60 leading-loose space-y-1">
             <p>・ 所有商品均為日本老件，非全新製品，請確認接受後再下單。</p>
             <p>・ 手工或手繪商品可能有細微差異，屬正常特徵。</p>

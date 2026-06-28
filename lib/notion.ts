@@ -1,81 +1,141 @@
 import { Client } from '@notionhq/client'
-import type { Product, BlogPost } from './types'
+import type { PageObjectResponse } from '@notionhq/client/build/src/api-endpoints'
+import type { Product, BlogPost, Stock, Category } from './types'
 
 const notion = new Client({ auth: process.env.NOTION_SECRET })
 
-function slugify(str: string) {
-  return str
-    .toLowerCase()
-    .replace(/[（）・\s]+/g, '-')
-    .replace(/[^\w-]/g, '')
-    .replace(/-+/g, '-')
-    .replace(/^-|-$/g, '')
-}
+// ── 屬性存取 helpers ──────────────────────────────────────────────────────────
 
-function getText(prop: any): string {
-  if (!prop) return ''
-  if (prop.type === 'rich_text') return prop.rich_text.map((r: any) => r.plain_text).join('')
-  if (prop.type === 'title') return prop.title.map((r: any) => r.plain_text).join('')
-  return ''
+function propTitle(prop: any): string {
+  return prop?.title?.map((r: any) => r.plain_text).join('') ?? ''
 }
-
-function getSelect(prop: any): string {
+function propText(prop: any): string {
+  return prop?.rich_text?.map((r: any) => r.plain_text).join('') ?? ''
+}
+function propNumber(prop: any): number | null {
+  return typeof prop?.number === 'number' ? prop.number : null
+}
+function propSelect(prop: any): string {
   return prop?.select?.name ?? ''
 }
-
-function getNumber(prop: any): number | null {
-  return prop?.number ?? null
-}
-
-function getCheckbox(prop: any): boolean {
+function propCheckbox(prop: any): boolean {
   return prop?.checkbox ?? false
 }
+function propDate(prop: any): string {
+  return prop?.date?.start ?? ''
+}
 
-export async function getProducts(): Promise<Product[]> {
+function toStock(value: string): Stock {
+  if (value === '數量有限') return 'limited'
+  if (value === '售完') return 'out'
+  return 'in'
+}
+
+// ── 商品 ─────────────────────────────────────────────────────────────────────
+
+export async function getProductsFromNotion(): Promise<Product[]> {
   const response = await notion.databases.query({
     database_id: process.env.NOTION_PRODUCTS_DB_ID!,
     filter: { property: '上架', checkbox: { equals: true } },
     sorts: [{ property: '商品ID', direction: 'ascending' }],
   })
 
-  return response.results.map((page: any) => {
-    const p = page.properties
-    const name = getText(p['商品名稱'])
-    return {
-      id: getText(p['商品ID']),
-      name,
-      slug: slugify(name),
-      category: getSelect(p['分類']) as Product['category'],
-      price: getNumber(p['售價（NT$）']) ?? 0,
-      salePrice: getNumber(p['特價（NT$）']),
-      stock: (getSelect(p['庫存']) || 'in') as Product['stock'],
-      material: getText(p['材質']),
-      size: getText(p['尺寸']),
-      description: getText(p['商品文案']),
-      imageFolder: getText(p['圖片資料夾']),
-      published: getCheckbox(p['上架']),
-    }
-  })
+  return response.results
+    .filter((r): r is PageObjectResponse => r.object === 'page' && 'properties' in r)
+    .map(page => {
+      const p = page.properties
+      return {
+        id:          propText(p['商品ID']) || page.id,
+        name:        propTitle(p['商品名稱']),
+        slug:        propText(p['商品ID']) || page.id,
+        category:    propSelect(p['分類']) as Category,
+        price:       propNumber(p['售價（NT$）']) ?? 0,
+        salePrice:   propNumber(p['特價（NT$）']),
+        stock:       toStock(propSelect(p['庫存'])),
+        material:    propText(p['材質']),
+        size:        propText(p['尺寸']),
+        description: propText(p['商品文案']),
+        imageFolder: propText(p['圖片資料夾']),
+        published:   propCheckbox(p['上架']),
+      }
+    })
 }
 
-export async function getBlogPosts(): Promise<BlogPost[]> {
+// ── 部落格列表 ────────────────────────────────────────────────────────────────
+
+export async function getBlogPostsFromNotion(): Promise<BlogPost[]> {
   const response = await notion.databases.query({
     database_id: process.env.NOTION_BLOG_DB_ID!,
     filter: { property: '發布', checkbox: { equals: true } },
     sorts: [{ property: '發布日期', direction: 'descending' }],
   })
 
-  return response.results.map((page: any) => {
-    const p = page.properties
-    const title = getText(p['文章標題'])
-    return {
-      id: page.id,
-      title,
-      slug: getText(p['Slug']) || slugify(title),
-      category: getSelect(p['分類']),
-      excerpt: getText(p['摘要']),
-      publishedAt: p['發布日期']?.date?.start ?? '',
-      published: getCheckbox(p['發布']),
-    }
-  })
+  return response.results
+    .filter((r): r is PageObjectResponse => r.object === 'page' && 'properties' in r)
+    .map(page => {
+      const p = page.properties
+      return {
+        id:          page.id,      // Notion page ID，用來之後抓 block 內容
+        title:       propTitle(p['文章標題']),
+        slug:        propText(p['Slug']) || page.id,
+        category:    propSelect(p['分類']),
+        excerpt:     propText(p['摘要']),
+        publishedAt: propDate(p['發布日期']),
+        published:   propCheckbox(p['發布']),
+      }
+    })
+}
+
+// ── 文章 Block 內容 ───────────────────────────────────────────────────────────
+
+export interface RichTextItem {
+  plain_text: string
+  href: string | null
+  annotations: {
+    bold: boolean
+    italic: boolean
+    strikethrough: boolean
+    underline: boolean
+    code: boolean
+    color: string
+  }
+}
+
+export interface NotionBlock {
+  id: string
+  type: string
+  has_children: boolean
+  paragraph?:           { rich_text: RichTextItem[]; color: string }
+  heading_1?:           { rich_text: RichTextItem[] }
+  heading_2?:           { rich_text: RichTextItem[] }
+  heading_3?:           { rich_text: RichTextItem[] }
+  bulleted_list_item?:  { rich_text: RichTextItem[] }
+  numbered_list_item?:  { rich_text: RichTextItem[] }
+  quote?:               { rich_text: RichTextItem[] }
+  callout?:             { rich_text: RichTextItem[]; icon?: { type: string; emoji?: string } }
+  code?:                { rich_text: RichTextItem[]; language: string }
+  image?:               {
+    type: 'external' | 'file'
+    external?: { url: string }
+    file?: { url: string }
+    caption: RichTextItem[]
+  }
+  divider?: Record<string, never>
+}
+
+export async function getNotionBlocks(pageId: string): Promise<NotionBlock[]> {
+  const blocks: NotionBlock[] = []
+  let cursor: string | undefined
+
+  do {
+    const res = await notion.blocks.children.list({
+      block_id: pageId,
+      page_size: 100,
+      ...(cursor ? { start_cursor: cursor } : {}),
+    })
+    blocks.push(...(res.results as NotionBlock[]))
+    cursor = res.has_more ? (res.next_cursor ?? undefined) : undefined
+  } while (cursor)
+
+  return blocks
 }
