@@ -3,7 +3,7 @@
     "folder": "fireking盤子",
     "images": [
       {
-        "original": "IMG_3791.JPG",
+        "original": "IMG_3791.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -19,96 +19,6 @@
             "webp": "styled-IMG_3791-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3792.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3792-lg.avif",
-            "webp": "IMG_3792-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3792-md.avif",
-            "webp": "IMG_3792-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3792-sm.avif",
-            "webp": "IMG_3792-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3793.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3793-lg.avif",
-            "webp": "IMG_3793-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3793-md.avif",
-            "webp": "IMG_3793-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3793-sm.avif",
-            "webp": "IMG_3793-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3794.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3794-lg.avif",
-            "webp": "IMG_3794-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3794-md.avif",
-            "webp": "IMG_3794-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3794-sm.avif",
-            "webp": "IMG_3794-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3796.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3796-lg.avif",
-            "webp": "IMG_3796-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3796-md.avif",
-            "webp": "IMG_3796-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3796-sm.avif",
-            "webp": "IMG_3796-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3797.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3797-lg.avif",
-            "webp": "IMG_3797-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3797-md.avif",
-            "webp": "IMG_3797-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3797-sm.avif",
-            "webp": "IMG_3797-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -116,7 +26,7 @@
     "folder": "suntory無尾熊玻璃杯",
     "images": [
       {
-        "original": "IMG_3835.JPG",
+        "original": "IMG_3835.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -134,259 +44,7 @@
         }
       },
       {
-        "original": "IMG_3836.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3836-lg.avif",
-            "webp": "IMG_3836-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3836-md.avif",
-            "webp": "IMG_3836-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3836-sm.avif",
-            "webp": "IMG_3836-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3837.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3837-lg.avif",
-            "webp": "IMG_3837-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3837-md.avif",
-            "webp": "IMG_3837-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3837-sm.avif",
-            "webp": "IMG_3837-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3838.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3838-lg.avif",
-            "webp": "IMG_3838-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3838-md.avif",
-            "webp": "IMG_3838-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3838-sm.avif",
-            "webp": "IMG_3838-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3839.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3839-lg.avif",
-            "webp": "IMG_3839-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3839-md.avif",
-            "webp": "IMG_3839-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3839-sm.avif",
-            "webp": "IMG_3839-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3840.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3840-lg.avif",
-            "webp": "IMG_3840-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3840-md.avif",
-            "webp": "IMG_3840-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3840-sm.avif",
-            "webp": "IMG_3840-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3841.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3841-lg.avif",
-            "webp": "IMG_3841-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3841-md.avif",
-            "webp": "IMG_3841-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3841-sm.avif",
-            "webp": "IMG_3841-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3842.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3842-lg.avif",
-            "webp": "IMG_3842-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3842-md.avif",
-            "webp": "IMG_3842-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3842-sm.avif",
-            "webp": "IMG_3842-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3843.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3843-lg.avif",
-            "webp": "IMG_3843-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3843-md.avif",
-            "webp": "IMG_3843-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3843-sm.avif",
-            "webp": "IMG_3843-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3844.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3844-lg.avif",
-            "webp": "IMG_3844-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3844-md.avif",
-            "webp": "IMG_3844-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3844-sm.avif",
-            "webp": "IMG_3844-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3845.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3845-lg.avif",
-            "webp": "IMG_3845-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3845-md.avif",
-            "webp": "IMG_3845-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3845-sm.avif",
-            "webp": "IMG_3845-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3846.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3846-lg.avif",
-            "webp": "IMG_3846-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3846-md.avif",
-            "webp": "IMG_3846-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3846-sm.avif",
-            "webp": "IMG_3846-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3847.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3847-lg.avif",
-            "webp": "IMG_3847-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3847-md.avif",
-            "webp": "IMG_3847-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3847-sm.avif",
-            "webp": "IMG_3847-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3848.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3848-lg.avif",
-            "webp": "IMG_3848-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3848-md.avif",
-            "webp": "IMG_3848-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3848-sm.avif",
-            "webp": "IMG_3848-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3849.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3849-lg.avif",
-            "webp": "IMG_3849-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3849-md.avif",
-            "webp": "IMG_3849-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3849-sm.avif",
-            "webp": "IMG_3849-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3850.JPG",
+        "original": "IMG_3850.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -400,42 +58,6 @@
           "sm": {
             "avif": "styled-IMG_3850-sm.avif",
             "webp": "styled-IMG_3850-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3851.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3851-lg.avif",
-            "webp": "IMG_3851-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3851-md.avif",
-            "webp": "IMG_3851-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3851-sm.avif",
-            "webp": "IMG_3851-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3852.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3852-lg.avif",
-            "webp": "IMG_3852-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3852-md.avif",
-            "webp": "IMG_3852-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3852-sm.avif",
-            "webp": "IMG_3852-sm.webp"
           }
         }
       }
@@ -550,7 +172,7 @@
     "folder": "乳牛水果叉",
     "images": [
       {
-        "original": "IMG_3886.JPG",
+        "original": "IMG_3886.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -564,168 +186,6 @@
           "sm": {
             "avif": "styled-IMG_3886-sm.avif",
             "webp": "styled-IMG_3886-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3887.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3887-lg.avif",
-            "webp": "IMG_3887-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3887-md.avif",
-            "webp": "IMG_3887-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3887-sm.avif",
-            "webp": "IMG_3887-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3888.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3888-lg.avif",
-            "webp": "IMG_3888-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3888-md.avif",
-            "webp": "IMG_3888-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3888-sm.avif",
-            "webp": "IMG_3888-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3889.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3889-lg.avif",
-            "webp": "IMG_3889-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3889-md.avif",
-            "webp": "IMG_3889-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3889-sm.avif",
-            "webp": "IMG_3889-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3890.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3890-lg.avif",
-            "webp": "IMG_3890-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3890-md.avif",
-            "webp": "IMG_3890-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3890-sm.avif",
-            "webp": "IMG_3890-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3891.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3891-lg.avif",
-            "webp": "IMG_3891-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3891-md.avif",
-            "webp": "IMG_3891-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3891-sm.avif",
-            "webp": "IMG_3891-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3892.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3892-lg.avif",
-            "webp": "IMG_3892-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3892-md.avif",
-            "webp": "IMG_3892-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3892-sm.avif",
-            "webp": "IMG_3892-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3893.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3893-lg.avif",
-            "webp": "IMG_3893-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3893-md.avif",
-            "webp": "IMG_3893-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3893-sm.avif",
-            "webp": "IMG_3893-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3894.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3894-lg.avif",
-            "webp": "IMG_3894-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3894-md.avif",
-            "webp": "IMG_3894-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3894-sm.avif",
-            "webp": "IMG_3894-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3895.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3895-lg.avif",
-            "webp": "IMG_3895-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3895-md.avif",
-            "webp": "IMG_3895-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3895-sm.avif",
-            "webp": "IMG_3895-sm.webp"
           }
         }
       }
@@ -830,7 +290,7 @@
     "folder": "勝利狗_大",
     "images": [
       {
-        "original": "IMG_3633.JPG",
+        "original": "IMG_3633.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -846,150 +306,6 @@
             "webp": "styled-IMG_3633-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3634.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3634-lg.avif",
-            "webp": "IMG_3634-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3634-md.avif",
-            "webp": "IMG_3634-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3634-sm.avif",
-            "webp": "IMG_3634-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3635.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3635-lg.avif",
-            "webp": "IMG_3635-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3635-md.avif",
-            "webp": "IMG_3635-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3635-sm.avif",
-            "webp": "IMG_3635-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3636.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3636-lg.avif",
-            "webp": "IMG_3636-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3636-md.avif",
-            "webp": "IMG_3636-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3636-sm.avif",
-            "webp": "IMG_3636-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3637.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3637-lg.avif",
-            "webp": "IMG_3637-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3637-md.avif",
-            "webp": "IMG_3637-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3637-sm.avif",
-            "webp": "IMG_3637-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3638.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3638-lg.avif",
-            "webp": "IMG_3638-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3638-md.avif",
-            "webp": "IMG_3638-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3638-sm.avif",
-            "webp": "IMG_3638-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3639.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3639-lg.avif",
-            "webp": "IMG_3639-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3639-md.avif",
-            "webp": "IMG_3639-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3639-sm.avif",
-            "webp": "IMG_3639-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3640.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3640-lg.avif",
-            "webp": "IMG_3640-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3640-md.avif",
-            "webp": "IMG_3640-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3640-sm.avif",
-            "webp": "IMG_3640-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3641.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3641-lg.avif",
-            "webp": "IMG_3641-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3641-md.avif",
-            "webp": "IMG_3641-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3641-sm.avif",
-            "webp": "IMG_3641-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -997,7 +313,7 @@
     "folder": "勝利狗_小",
     "images": [
       {
-        "original": "IMG_3627.JPG",
+        "original": "IMG_3627.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -1011,96 +327,6 @@
           "sm": {
             "avif": "styled-IMG_3627-sm.avif",
             "webp": "styled-IMG_3627-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3628.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3628-lg.avif",
-            "webp": "IMG_3628-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3628-md.avif",
-            "webp": "IMG_3628-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3628-sm.avif",
-            "webp": "IMG_3628-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3629.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3629-lg.avif",
-            "webp": "IMG_3629-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3629-md.avif",
-            "webp": "IMG_3629-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3629-sm.avif",
-            "webp": "IMG_3629-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3630.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3630-lg.avif",
-            "webp": "IMG_3630-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3630-md.avif",
-            "webp": "IMG_3630-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3630-sm.avif",
-            "webp": "IMG_3630-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3631.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3631-lg.avif",
-            "webp": "IMG_3631-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3631-md.avif",
-            "webp": "IMG_3631-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3631-sm.avif",
-            "webp": "IMG_3631-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3632.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3632-lg.avif",
-            "webp": "IMG_3632-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3632-md.avif",
-            "webp": "IMG_3632-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3632-sm.avif",
-            "webp": "IMG_3632-sm.webp"
           }
         }
       }
@@ -1151,7 +377,7 @@
     "folder": "左手瀨戶貓_大",
     "images": [
       {
-        "original": "IMG_3642.JPG",
+        "original": "IMG_3642.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -1167,96 +393,6 @@
             "webp": "styled-IMG_3642-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3643.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3643-lg.avif",
-            "webp": "IMG_3643-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3643-md.avif",
-            "webp": "IMG_3643-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3643-sm.avif",
-            "webp": "IMG_3643-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3644.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3644-lg.avif",
-            "webp": "IMG_3644-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3644-md.avif",
-            "webp": "IMG_3644-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3644-sm.avif",
-            "webp": "IMG_3644-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3645.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3645-lg.avif",
-            "webp": "IMG_3645-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3645-md.avif",
-            "webp": "IMG_3645-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3645-sm.avif",
-            "webp": "IMG_3645-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3646.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3646-lg.avif",
-            "webp": "IMG_3646-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3646-md.avif",
-            "webp": "IMG_3646-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3646-sm.avif",
-            "webp": "IMG_3646-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3647.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3647-lg.avif",
-            "webp": "IMG_3647-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3647-md.avif",
-            "webp": "IMG_3647-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3647-sm.avif",
-            "webp": "IMG_3647-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -1264,7 +400,7 @@
     "folder": "座團貓_迷你",
     "images": [
       {
-        "original": "IMG_3734.JPG",
+        "original": "IMG_3734.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -1280,96 +416,6 @@
             "webp": "styled-IMG_3734-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3735.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3735-lg.avif",
-            "webp": "IMG_3735-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3735-md.avif",
-            "webp": "IMG_3735-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3735-sm.avif",
-            "webp": "IMG_3735-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3736.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3736-lg.avif",
-            "webp": "IMG_3736-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3736-md.avif",
-            "webp": "IMG_3736-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3736-sm.avif",
-            "webp": "IMG_3736-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3737.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3737-lg.avif",
-            "webp": "IMG_3737-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3737-md.avif",
-            "webp": "IMG_3737-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3737-sm.avif",
-            "webp": "IMG_3737-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3738.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3738-lg.avif",
-            "webp": "IMG_3738-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3738-md.avif",
-            "webp": "IMG_3738-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3738-sm.avif",
-            "webp": "IMG_3738-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3739.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3739-lg.avif",
-            "webp": "IMG_3739-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3739-md.avif",
-            "webp": "IMG_3739-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3739-sm.avif",
-            "webp": "IMG_3739-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -1377,7 +423,7 @@
     "folder": "恐龍玻璃杯",
     "images": [
       {
-        "original": "IMG_3853.JPG",
+        "original": "IMG_3853.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -1393,330 +439,6 @@
             "webp": "styled-IMG_3853-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3854.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3854-lg.avif",
-            "webp": "IMG_3854-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3854-md.avif",
-            "webp": "IMG_3854-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3854-sm.avif",
-            "webp": "IMG_3854-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3855.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3855-lg.avif",
-            "webp": "IMG_3855-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3855-md.avif",
-            "webp": "IMG_3855-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3855-sm.avif",
-            "webp": "IMG_3855-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3856.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3856-lg.avif",
-            "webp": "IMG_3856-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3856-md.avif",
-            "webp": "IMG_3856-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3856-sm.avif",
-            "webp": "IMG_3856-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3857.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3857-lg.avif",
-            "webp": "IMG_3857-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3857-md.avif",
-            "webp": "IMG_3857-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3857-sm.avif",
-            "webp": "IMG_3857-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3858.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3858-lg.avif",
-            "webp": "IMG_3858-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3858-md.avif",
-            "webp": "IMG_3858-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3858-sm.avif",
-            "webp": "IMG_3858-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3859.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3859-lg.avif",
-            "webp": "IMG_3859-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3859-md.avif",
-            "webp": "IMG_3859-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3859-sm.avif",
-            "webp": "IMG_3859-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3860.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3860-lg.avif",
-            "webp": "IMG_3860-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3860-md.avif",
-            "webp": "IMG_3860-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3860-sm.avif",
-            "webp": "IMG_3860-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3861.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3861-lg.avif",
-            "webp": "IMG_3861-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3861-md.avif",
-            "webp": "IMG_3861-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3861-sm.avif",
-            "webp": "IMG_3861-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3862.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3862-lg.avif",
-            "webp": "IMG_3862-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3862-md.avif",
-            "webp": "IMG_3862-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3862-sm.avif",
-            "webp": "IMG_3862-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3863.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3863-lg.avif",
-            "webp": "IMG_3863-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3863-md.avif",
-            "webp": "IMG_3863-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3863-sm.avif",
-            "webp": "IMG_3863-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3864.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3864-lg.avif",
-            "webp": "IMG_3864-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3864-md.avif",
-            "webp": "IMG_3864-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3864-sm.avif",
-            "webp": "IMG_3864-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3865.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3865-lg.avif",
-            "webp": "IMG_3865-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3865-md.avif",
-            "webp": "IMG_3865-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3865-sm.avif",
-            "webp": "IMG_3865-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3866.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3866-lg.avif",
-            "webp": "IMG_3866-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3866-md.avif",
-            "webp": "IMG_3866-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3866-sm.avif",
-            "webp": "IMG_3866-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3867.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3867-lg.avif",
-            "webp": "IMG_3867-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3867-md.avif",
-            "webp": "IMG_3867-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3867-sm.avif",
-            "webp": "IMG_3867-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3868.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3868-lg.avif",
-            "webp": "IMG_3868-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3868-md.avif",
-            "webp": "IMG_3868-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3868-sm.avif",
-            "webp": "IMG_3868-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3869.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3869-lg.avif",
-            "webp": "IMG_3869-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3869-md.avif",
-            "webp": "IMG_3869-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3869-sm.avif",
-            "webp": "IMG_3869-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3870.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3870-lg.avif",
-            "webp": "IMG_3870-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3870-md.avif",
-            "webp": "IMG_3870-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3870-sm.avif",
-            "webp": "IMG_3870-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3871.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3871-lg.avif",
-            "webp": "IMG_3871-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3871-md.avif",
-            "webp": "IMG_3871-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3871-sm.avif",
-            "webp": "IMG_3871-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -1724,7 +446,7 @@
     "folder": "拜託貓_大拙",
     "images": [
       {
-        "original": "IMG_3679.JPG",
+        "original": "IMG_3679.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -1740,96 +462,6 @@
             "webp": "styled-IMG_3679-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3680.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3680-lg.avif",
-            "webp": "IMG_3680-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3680-md.avif",
-            "webp": "IMG_3680-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3680-sm.avif",
-            "webp": "IMG_3680-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3681.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3681-lg.avif",
-            "webp": "IMG_3681-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3681-md.avif",
-            "webp": "IMG_3681-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3681-sm.avif",
-            "webp": "IMG_3681-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3682.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3682-lg.avif",
-            "webp": "IMG_3682-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3682-md.avif",
-            "webp": "IMG_3682-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3682-sm.avif",
-            "webp": "IMG_3682-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3683.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3683-lg.avif",
-            "webp": "IMG_3683-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3683-md.avif",
-            "webp": "IMG_3683-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3683-sm.avif",
-            "webp": "IMG_3683-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3685.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3685-lg.avif",
-            "webp": "IMG_3685-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3685-md.avif",
-            "webp": "IMG_3685-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3685-sm.avif",
-            "webp": "IMG_3685-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -1837,7 +469,7 @@
     "folder": "拜託貓_小",
     "images": [
       {
-        "original": "IMG_3721.JPG",
+        "original": "IMG_3721.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -1853,96 +485,6 @@
             "webp": "styled-IMG_3721-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3722.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3722-lg.avif",
-            "webp": "IMG_3722-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3722-md.avif",
-            "webp": "IMG_3722-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3722-sm.avif",
-            "webp": "IMG_3722-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3723.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3723-lg.avif",
-            "webp": "IMG_3723-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3723-md.avif",
-            "webp": "IMG_3723-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3723-sm.avif",
-            "webp": "IMG_3723-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3724.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3724-lg.avif",
-            "webp": "IMG_3724-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3724-md.avif",
-            "webp": "IMG_3724-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3724-sm.avif",
-            "webp": "IMG_3724-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3725.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3725-lg.avif",
-            "webp": "IMG_3725-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3725-md.avif",
-            "webp": "IMG_3725-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3725-sm.avif",
-            "webp": "IMG_3725-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3726.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3726-lg.avif",
-            "webp": "IMG_3726-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3726-md.avif",
-            "webp": "IMG_3726-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3726-sm.avif",
-            "webp": "IMG_3726-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -1950,7 +492,7 @@
     "folder": "水晶貓_迷你左右",
     "images": [
       {
-        "original": "IMG_3757.JPG",
+        "original": "IMG_3757.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -1966,168 +508,6 @@
             "webp": "styled-IMG_3757-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3759.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3759-lg.avif",
-            "webp": "IMG_3759-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3759-md.avif",
-            "webp": "IMG_3759-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3759-sm.avif",
-            "webp": "IMG_3759-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3760.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3760-lg.avif",
-            "webp": "IMG_3760-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3760-md.avif",
-            "webp": "IMG_3760-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3760-sm.avif",
-            "webp": "IMG_3760-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3761.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3761-lg.avif",
-            "webp": "IMG_3761-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3761-md.avif",
-            "webp": "IMG_3761-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3761-sm.avif",
-            "webp": "IMG_3761-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3762.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3762-lg.avif",
-            "webp": "IMG_3762-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3762-md.avif",
-            "webp": "IMG_3762-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3762-sm.avif",
-            "webp": "IMG_3762-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3763.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3763-lg.avif",
-            "webp": "IMG_3763-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3763-md.avif",
-            "webp": "IMG_3763-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3763-sm.avif",
-            "webp": "IMG_3763-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3764.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3764-lg.avif",
-            "webp": "IMG_3764-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3764-md.avif",
-            "webp": "IMG_3764-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3764-sm.avif",
-            "webp": "IMG_3764-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3765.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3765-lg.avif",
-            "webp": "IMG_3765-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3765-md.avif",
-            "webp": "IMG_3765-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3765-sm.avif",
-            "webp": "IMG_3765-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3766.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3766-lg.avif",
-            "webp": "IMG_3766-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3766-md.avif",
-            "webp": "IMG_3766-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3766-sm.avif",
-            "webp": "IMG_3766-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3767.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3767-lg.avif",
-            "webp": "IMG_3767-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3767-md.avif",
-            "webp": "IMG_3767-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3767-sm.avif",
-            "webp": "IMG_3767-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -2135,7 +515,7 @@
     "folder": "瀨戶貓_中左右",
     "images": [
       {
-        "original": "IMG_3702.JPG",
+        "original": "IMG_3702.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -2151,204 +531,6 @@
             "webp": "styled-IMG_3702-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3703.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3703-lg.avif",
-            "webp": "IMG_3703-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3703-md.avif",
-            "webp": "IMG_3703-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3703-sm.avif",
-            "webp": "IMG_3703-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3704.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3704-lg.avif",
-            "webp": "IMG_3704-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3704-md.avif",
-            "webp": "IMG_3704-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3704-sm.avif",
-            "webp": "IMG_3704-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3705.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3705-lg.avif",
-            "webp": "IMG_3705-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3705-md.avif",
-            "webp": "IMG_3705-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3705-sm.avif",
-            "webp": "IMG_3705-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3706.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3706-lg.avif",
-            "webp": "IMG_3706-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3706-md.avif",
-            "webp": "IMG_3706-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3706-sm.avif",
-            "webp": "IMG_3706-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3707.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3707-lg.avif",
-            "webp": "IMG_3707-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3707-md.avif",
-            "webp": "IMG_3707-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3707-sm.avif",
-            "webp": "IMG_3707-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3708.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3708-lg.avif",
-            "webp": "IMG_3708-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3708-md.avif",
-            "webp": "IMG_3708-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3708-sm.avif",
-            "webp": "IMG_3708-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3709.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3709-lg.avif",
-            "webp": "IMG_3709-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3709-md.avif",
-            "webp": "IMG_3709-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3709-sm.avif",
-            "webp": "IMG_3709-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3710.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3710-lg.avif",
-            "webp": "IMG_3710-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3710-md.avif",
-            "webp": "IMG_3710-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3710-sm.avif",
-            "webp": "IMG_3710-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3711.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3711-lg.avif",
-            "webp": "IMG_3711-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3711-md.avif",
-            "webp": "IMG_3711-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3711-sm.avif",
-            "webp": "IMG_3711-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3712.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3712-lg.avif",
-            "webp": "IMG_3712-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3712-md.avif",
-            "webp": "IMG_3712-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3712-sm.avif",
-            "webp": "IMG_3712-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3713.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3713-lg.avif",
-            "webp": "IMG_3713-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3713-md.avif",
-            "webp": "IMG_3713-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3713-sm.avif",
-            "webp": "IMG_3713-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -2356,7 +538,7 @@
     "folder": "玻璃貓_迷你右",
     "images": [
       {
-        "original": "IMG_3768.JPG",
+        "original": "IMG_3768.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -2372,96 +554,6 @@
             "webp": "styled-IMG_3768-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3769.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3769-lg.avif",
-            "webp": "IMG_3769-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3769-md.avif",
-            "webp": "IMG_3769-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3769-sm.avif",
-            "webp": "IMG_3769-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3770.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3770-lg.avif",
-            "webp": "IMG_3770-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3770-md.avif",
-            "webp": "IMG_3770-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3770-sm.avif",
-            "webp": "IMG_3770-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3771.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3771-lg.avif",
-            "webp": "IMG_3771-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3771-md.avif",
-            "webp": "IMG_3771-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3771-sm.avif",
-            "webp": "IMG_3771-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3773.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3773-lg.avif",
-            "webp": "IMG_3773-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3773-md.avif",
-            "webp": "IMG_3773-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3773-sm.avif",
-            "webp": "IMG_3773-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3774.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3774-lg.avif",
-            "webp": "IMG_3774-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3774-md.avif",
-            "webp": "IMG_3774-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3774-sm.avif",
-            "webp": "IMG_3774-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -2469,7 +561,7 @@
     "folder": "福壽雙子貓_迷你",
     "images": [
       {
-        "original": "IMG_3740.JPG",
+        "original": "IMG_3740.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -2485,96 +577,6 @@
             "webp": "styled-IMG_3740-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3741.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3741-lg.avif",
-            "webp": "IMG_3741-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3741-md.avif",
-            "webp": "IMG_3741-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3741-sm.avif",
-            "webp": "IMG_3741-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3742.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3742-lg.avif",
-            "webp": "IMG_3742-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3742-md.avif",
-            "webp": "IMG_3742-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3742-sm.avif",
-            "webp": "IMG_3742-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3743.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3743-lg.avif",
-            "webp": "IMG_3743-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3743-md.avif",
-            "webp": "IMG_3743-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3743-sm.avif",
-            "webp": "IMG_3743-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3744.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3744-lg.avif",
-            "webp": "IMG_3744-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3744-md.avif",
-            "webp": "IMG_3744-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3744-sm.avif",
-            "webp": "IMG_3744-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3745.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3745-lg.avif",
-            "webp": "IMG_3745-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3745-md.avif",
-            "webp": "IMG_3745-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3745-sm.avif",
-            "webp": "IMG_3745-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -2582,7 +584,7 @@
     "folder": "純白貓_大左",
     "images": [
       {
-        "original": "IMG_3827.JPG",
+        "original": "IMG_3827.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -2598,132 +600,6 @@
             "webp": "styled-IMG_3827-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3828.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3828-lg.avif",
-            "webp": "IMG_3828-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3828-md.avif",
-            "webp": "IMG_3828-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3828-sm.avif",
-            "webp": "IMG_3828-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3829.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3829-lg.avif",
-            "webp": "IMG_3829-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3829-md.avif",
-            "webp": "IMG_3829-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3829-sm.avif",
-            "webp": "IMG_3829-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3830.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3830-lg.avif",
-            "webp": "IMG_3830-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3830-md.avif",
-            "webp": "IMG_3830-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3830-sm.avif",
-            "webp": "IMG_3830-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3831.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3831-lg.avif",
-            "webp": "IMG_3831-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3831-md.avif",
-            "webp": "IMG_3831-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3831-sm.avif",
-            "webp": "IMG_3831-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3832.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3832-lg.avif",
-            "webp": "IMG_3832-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3832-md.avif",
-            "webp": "IMG_3832-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3832-sm.avif",
-            "webp": "IMG_3832-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3833.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3833-lg.avif",
-            "webp": "IMG_3833-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3833-md.avif",
-            "webp": "IMG_3833-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3833-sm.avif",
-            "webp": "IMG_3833-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3834.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3834-lg.avif",
-            "webp": "IMG_3834-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3834-md.avif",
-            "webp": "IMG_3834-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3834-sm.avif",
-            "webp": "IMG_3834-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -2731,7 +607,7 @@
     "folder": "舉左手純白貓_迷你",
     "images": [
       {
-        "original": "IMG_3751.JPG",
+        "original": "IMG_3751.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -2747,96 +623,6 @@
             "webp": "styled-IMG_3751-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3752.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3752-lg.avif",
-            "webp": "IMG_3752-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3752-md.avif",
-            "webp": "IMG_3752-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3752-sm.avif",
-            "webp": "IMG_3752-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3753.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3753-lg.avif",
-            "webp": "IMG_3753-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3753-md.avif",
-            "webp": "IMG_3753-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3753-sm.avif",
-            "webp": "IMG_3753-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3754.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3754-lg.avif",
-            "webp": "IMG_3754-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3754-md.avif",
-            "webp": "IMG_3754-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3754-sm.avif",
-            "webp": "IMG_3754-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3755.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3755-lg.avif",
-            "webp": "IMG_3755-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3755-md.avif",
-            "webp": "IMG_3755-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3755-sm.avif",
-            "webp": "IMG_3755-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3756.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3756-lg.avif",
-            "webp": "IMG_3756-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3756-md.avif",
-            "webp": "IMG_3756-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3756-sm.avif",
-            "webp": "IMG_3756-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -2844,7 +630,7 @@
     "folder": "舉雙手純白貓_迷你",
     "images": [
       {
-        "original": "IMG_3746.JPG",
+        "original": "IMG_3746.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -2860,78 +646,6 @@
             "webp": "styled-IMG_3746-sm.webp"
           }
         }
-      },
-      {
-        "original": "IMG_3747.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3747-lg.avif",
-            "webp": "IMG_3747-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3747-md.avif",
-            "webp": "IMG_3747-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3747-sm.avif",
-            "webp": "IMG_3747-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3748.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3748-lg.avif",
-            "webp": "IMG_3748-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3748-md.avif",
-            "webp": "IMG_3748-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3748-sm.avif",
-            "webp": "IMG_3748-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3749.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3749-lg.avif",
-            "webp": "IMG_3749-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3749-md.avif",
-            "webp": "IMG_3749-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3749-sm.avif",
-            "webp": "IMG_3749-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3750.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3750-lg.avif",
-            "webp": "IMG_3750-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3750-md.avif",
-            "webp": "IMG_3750-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3750-sm.avif",
-            "webp": "IMG_3750-sm.webp"
-          }
-        }
       }
     ]
   },
@@ -2939,7 +653,7 @@
     "folder": "貓和菓子罐_大",
     "images": [
       {
-        "original": "IMG_3782.JPG",
+        "original": "IMG_3782.jpg",
         "styled": true,
         "sizes": {
           "lg": {
@@ -2953,150 +667,6 @@
           "sm": {
             "avif": "styled-IMG_3782-sm.avif",
             "webp": "styled-IMG_3782-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3783.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3783-lg.avif",
-            "webp": "IMG_3783-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3783-md.avif",
-            "webp": "IMG_3783-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3783-sm.avif",
-            "webp": "IMG_3783-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3784.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3784-lg.avif",
-            "webp": "IMG_3784-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3784-md.avif",
-            "webp": "IMG_3784-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3784-sm.avif",
-            "webp": "IMG_3784-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3785.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3785-lg.avif",
-            "webp": "IMG_3785-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3785-md.avif",
-            "webp": "IMG_3785-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3785-sm.avif",
-            "webp": "IMG_3785-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3786.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3786-lg.avif",
-            "webp": "IMG_3786-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3786-md.avif",
-            "webp": "IMG_3786-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3786-sm.avif",
-            "webp": "IMG_3786-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3787.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3787-lg.avif",
-            "webp": "IMG_3787-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3787-md.avif",
-            "webp": "IMG_3787-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3787-sm.avif",
-            "webp": "IMG_3787-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3788.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3788-lg.avif",
-            "webp": "IMG_3788-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3788-md.avif",
-            "webp": "IMG_3788-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3788-sm.avif",
-            "webp": "IMG_3788-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3789.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3789-lg.avif",
-            "webp": "IMG_3789-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3789-md.avif",
-            "webp": "IMG_3789-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3789-sm.avif",
-            "webp": "IMG_3789-sm.webp"
-          }
-        }
-      },
-      {
-        "original": "IMG_3790.JPG",
-        "styled": false,
-        "sizes": {
-          "lg": {
-            "avif": "IMG_3790-lg.avif",
-            "webp": "IMG_3790-lg.webp"
-          },
-          "md": {
-            "avif": "IMG_3790-md.avif",
-            "webp": "IMG_3790-md.webp"
-          },
-          "sm": {
-            "avif": "IMG_3790-sm.avif",
-            "webp": "IMG_3790-sm.webp"
           }
         }
       }
