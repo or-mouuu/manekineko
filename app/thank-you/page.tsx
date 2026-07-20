@@ -22,7 +22,7 @@ export default async function ThankYouPage({ searchParams }: PageProps) {
               付款已完成，我們將盡快為您備貨出貨。
             </p>
             {MerchantTradeNo && (
-              <p className="text-xs text-warm/60 mb-8">
+              <p className="text-xs text-charcoal/50 mb-8">
                 訂單編號：{MerchantTradeNo}
               </p>
             )}

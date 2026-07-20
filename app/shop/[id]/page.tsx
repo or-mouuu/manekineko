@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { fetchAllProductIds, fetchProduct, fetchProducts } from '@/lib/content'
-import { getProductImages, getFirstProductImage } from '@/lib/images'
+import { getProductAllImages, getProductFirstImage } from '@/lib/images'
 import ProductCard from '@/components/ProductCard'
 import ProductGallery from '@/components/ProductGallery'
 import AddToCartButton from '@/components/AddToCartButton'
@@ -30,8 +30,8 @@ export default async function ProductPage({ params }: PageProps) {
   const product = await fetchProduct(id)
   if (!product) notFound()
 
-  const images = getProductImages(product.imageFolder, 'lg')
-  const firstImageSrc = getFirstProductImage(product.imageFolder, 'sm')?.webp ?? ''
+  const images = getProductAllImages(product, 'lg')
+  const firstImageSrc = getProductFirstImage(product, 'sm')?.webp ?? ''
 
   // 同分類其他商品
   const allInCategory = await fetchProducts(product.category)
@@ -40,7 +40,7 @@ export default async function ProductPage({ params }: PageProps) {
   return (
     <main className="min-h-screen">
       {/* Breadcrumb */}
-      <div className="max-w-6xl mx-auto px-6 py-4 text-xs text-warm/60 flex gap-2 items-center">
+      <div className="max-w-6xl mx-auto px-6 py-4 text-xs text-charcoal/50 flex gap-2 items-center">
         <Link href="/shop" className="hover:text-charcoal transition-colors">線上商店</Link>
         <span>›</span>
         <span className="text-charcoal">{product.name}</span>
@@ -55,7 +55,7 @@ export default async function ProductPage({ params }: PageProps) {
         <div className="md:pt-4">
           <Link
             href={`/shop?cat=${encodeURIComponent(product.category)}`}
-            className="text-xs tracking-widest text-warm/60 hover:text-gold transition-colors mb-3 block"
+            className="text-xs tracking-widest text-charcoal/50 hover:text-gold transition-colors mb-3 block"
           >
             {product.category}
           </Link>
@@ -69,7 +69,7 @@ export default async function ProductPage({ params }: PageProps) {
             {product.salePrice ? (
               <div className="flex items-baseline gap-3">
                 <span className="text-2xl text-vermillion">NT$ {product.salePrice.toLocaleString()}</span>
-                <span className="text-sm text-warm line-through">NT$ {product.price.toLocaleString()}</span>
+                <span className="text-sm text-charcoal/40 line-through">NT$ {product.price.toLocaleString()}</span>
               </div>
             ) : (
               <span className="text-2xl text-charcoal">NT$ {product.price.toLocaleString()}</span>
@@ -81,7 +81,7 @@ export default async function ProductPage({ params }: PageProps) {
           </div>
 
           {product.stock === 'out' && (
-            <p className="text-xs text-warm/60 text-center mb-6 tracking-wide">
+            <p className="text-xs text-charcoal/50 text-center mb-6 tracking-wide">
               如有補貨需求歡迎來信詢問
             </p>
           )}
@@ -89,11 +89,11 @@ export default async function ProductPage({ params }: PageProps) {
           {/* Specs */}
           <dl className="border-t border-warm pt-6 space-y-3 text-sm">
             <div className="flex gap-4">
-              <dt className="text-warm/60 w-16 shrink-0">材質</dt>
+              <dt className="text-charcoal/50 w-16 shrink-0">材質</dt>
               <dd className="text-charcoal">{product.material}</dd>
             </div>
             <div className="flex gap-4">
-              <dt className="text-warm/60 w-16 shrink-0">尺寸</dt>
+              <dt className="text-charcoal/50 w-16 shrink-0">尺寸</dt>
               <dd className="text-charcoal">{product.size}</dd>
             </div>
           </dl>
@@ -124,7 +124,7 @@ export default async function ProductPage({ params }: PageProps) {
                 <ProductCard
                   key={p.id}
                   product={p}
-                  image={getFirstProductImage(p.imageFolder, 'sm')}
+                  image={getProductFirstImage(p, 'sm')}
                 />
               ))}
             </div>

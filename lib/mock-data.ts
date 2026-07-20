@@ -79,13 +79,6 @@ export const MOCK_PRODUCTS: Product[] = [
     imageFolder: '瀨戶貓_中左右', published: true,
   },
   {
-    id: '12', name: '炸裂貓（小）', slug: '12',
-    category: '招財貓', price: 780, salePrice: null, stock: 'in',
-    material: '陶瓷', size: '小型',
-    description: '名字充滿破格的幽默感，造型打破招財貓常規，以誇張動態表現滿腔「招財爆發力」。收藏界的話題款，凡見過的人無不過目難忘。',
-    imageFolder: '炸裂貓_小', published: true,
-  },
-  {
     id: '13', name: '玻璃貓（迷你右）', slug: '13',
     category: '招財貓', price: 480, salePrice: null, stock: 'in',
     material: '玻璃', size: '迷你',
@@ -205,32 +198,11 @@ export const MOCK_PRODUCTS: Product[] = [
     imageFolder: '恐龍玻璃杯', published: true,
   },
   {
-    id: '30', name: '古董鵝頸檯燈（乳白燈罩）', slug: '30',
-    category: '古道具・雜貨', price: 3200, salePrice: null, stock: 'limited',
-    material: '木質・黃銅・玻璃', size: '約 H35cm',
-    description: '深棕木質底座搭配黃銅彎頸，燈罩為乳白色玻璃百合花造型，點燈後暈散柔和溫暖的光，如置身百年前的書房。昭和初期至中期日本和洋折衷空間的典型器物，如今已難得一見。',
-    imageFolder: '檯燈_乳白', published: true,
-  },
-  {
-    id: '31', name: '古董鵝頸檯燈（半透明燈罩）', slug: '31',
-    category: '古道具・雜貨', price: 2980, salePrice: null, stock: 'limited',
-    material: '木質・黃銅・半透明玻璃', size: '約 H35cm',
-    description: '同款鵝頸古董檯燈，燈罩改為半透明花瓣玻璃，光線更為通透，點燈後散發夢幻的霧感光暈。深棕木底、黃銅彎頸與霧面玻璃三種材質，完美呈現昭和美學的精髓。',
-    imageFolder: '檯燈_半透明', published: true,
-  },
-  {
     id: '32', name: '香蘭社豆皿', slug: '32',
     category: '古道具・雜貨', price: 880, salePrice: null, stock: 'in',
     material: '有田燒骨瓷', size: '約 9cm',
     description: '日本頂級骨瓷品牌「香蘭社」出品的有田燒豆皿，薄胎白瓷之上精緻彩繪，典雅細膩。可盛醬汁、薬味，也作為首飾或小物的置放盤，一物多用，每次使用都是與一流工藝的邂逅。',
     imageFolder: '香蘭社豆皿', published: true,
-  },
-  {
-    id: '33', name: '偶爾設計 水果造型鑰匙圈', slug: '33',
-    category: '古道具・雜貨', price: 280, salePrice: null, stock: 'in',
-    material: '壓克力', size: '鑰匙圈',
-    description: '台灣設計品牌「偶爾（OR Design）」出品的壓克力鑰匙圈，以削皮的蘋果（紅）與橘子（橙）為靈感，幾何手法抽象化水果紋理。鮮明色彩與討喜造型，讓每天摸鑰匙的瞬間都充滿好心情。',
-    imageFolder: '2024偶爾賀卡', published: true,
   },
 ]
 

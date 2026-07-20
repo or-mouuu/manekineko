@@ -7,9 +7,11 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "convert-images": "node scripts/convert-images.mjs"
+    "convert-images": "node scripts/convert-images.mjs",
+    "style-images": "node scripts/style-backgrounds.mjs"
   },
   "dependencies": {
+    "@google/genai": "^1.52.0",
     "@notionhq/client": "^2.2.15",
     "next": "^16.2.9",
     "react": "^18.3.1",

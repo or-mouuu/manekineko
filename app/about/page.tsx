@@ -10,11 +10,11 @@ export default function AboutPage() {
   return (
     <main className="min-h-screen">
       {/* Hero */}
-      <div className="bg-ink text-cream py-20 px-6">
+      <div className="bg-paper border-b border-stone/60 py-20 px-6">
         <div className="max-w-2xl mx-auto text-center">
-          <p className="text-xs tracking-widest text-warm/50 mb-4">ABOUT</p>
+          <p className="text-xs tracking-widest text-charcoal/50 mb-4">ABOUT</p>
           <h1 className="font-serif text-4xl md:text-5xl tracking-widest mb-6">招貓堂について</h1>
-          <p className="text-sm text-warm/60 tracking-wider leading-loose">
+          <p className="text-sm text-charcoal/60 tracking-wider leading-loose">
             招財貓と日本の古道具
           </p>
         </div>

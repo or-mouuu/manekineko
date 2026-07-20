@@ -1,8 +1,9 @@
 import type { Metadata } from 'next'
 import ProductCard from '@/components/ProductCard'
 import { fetchProducts } from '@/lib/content'
-import { getFirstProductImage } from '@/lib/images'
+import { getProductFirstImage } from '@/lib/images'
 import type { Category } from '@/lib/types'
+import Reveal from '@/components/Reveal'
 
 export const revalidate = 60   // Notion 更新後最多 60 秒生效
 
@@ -28,9 +29,9 @@ export default async function ShopPage({ searchParams }: PageProps) {
   return (
     <main className="min-h-screen">
       {/* Hero bar */}
-      <div className="bg-ink text-cream py-12 px-6">
+      <div className="bg-paper border-b border-stone/60 py-12 px-6">
         <div className="max-w-6xl mx-auto">
-          <p className="text-xs tracking-widest text-warm/50 mb-2">SHOP</p>
+          <p className="text-xs tracking-widest text-charcoal/50 mb-2">SHOP</p>
           <h1 className="font-serif text-3xl md:text-4xl tracking-widest">線上商店</h1>
         </div>
       </div>
@@ -54,7 +55,7 @@ export default async function ShopPage({ searchParams }: PageProps) {
               </a>
             )
           })}
-          <span className="ml-auto self-center text-xs text-warm whitespace-nowrap">
+          <span className="ml-auto self-center text-xs text-charcoal/50 whitespace-nowrap">
             共 {products.length} 件
           </span>
         </div>
@@ -63,15 +64,16 @@ export default async function ShopPage({ searchParams }: PageProps) {
       {/* Grid */}
       <div className="max-w-6xl mx-auto px-6 py-12">
         {products.length === 0 ? (
-          <p className="text-center text-warm py-24 tracking-widest">目前沒有商品</p>
+          <p className="text-center text-charcoal/50 py-24 tracking-widest">目前沒有商品</p>
         ) : (
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-12">
-            {products.map(product => (
-              <ProductCard
-                key={product.id}
-                product={product}
-                image={getFirstProductImage(product.imageFolder, 'sm')}
-              />
+            {products.map((product, i) => (
+              <Reveal key={product.id} delay={Math.min(i, 7) * 70}>
+                <ProductCard
+                  product={product}
+                  image={getProductFirstImage(product, 'sm')}
+                />
+              </Reveal>
             ))}
           </div>
         )}

@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { MOCK_PRODUCTS } from '@/lib/mock-data'
 import { getFirstProductImage } from '@/lib/images'
 import ProductCard from '@/components/ProductCard'
+import Reveal from '@/components/Reveal'
 
 export default function HomePage() {
   const featured = MOCK_PRODUCTS.slice(0, 4)
@@ -9,28 +10,28 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="min-h-[90vh] bg-ink flex flex-col items-center justify-center text-cream px-6 relative overflow-hidden">
+      <section className="min-h-[78vh] bg-cream flex flex-col items-center justify-center text-ink px-6 relative overflow-hidden">
         <div
-          className="absolute inset-0 opacity-5 pointer-events-none"
-          style={{ backgroundImage: 'radial-gradient(circle at 50% 50%, #c9a84c 0%, transparent 70%)' }}
+          className="absolute inset-0 opacity-60 pointer-events-none"
+          style={{ backgroundImage: 'radial-gradient(circle at 50% 42%, #f4ede0 0%, transparent 62%)' }}
         />
-        <div className="relative text-center max-w-2xl">
-          <p className="text-xs tracking-[0.4em] text-warm/50 mb-6">招財貓と日本の古道具</p>
-          <h1 className="font-serif text-5xl md:text-7xl tracking-[0.2em] mb-3 text-cream">
+        <Reveal className="relative text-center max-w-2xl">
+          <p className="text-xs tracking-[0.4em] text-charcoal/50 mb-6">招財貓と日本の古道具</p>
+          <h1 className="font-serif text-5xl md:text-7xl tracking-[0.2em] mb-3 text-ink">
             招貓堂
           </h1>
           <div className="w-12 h-px bg-gold mx-auto my-8" />
-          <p className="text-sm text-warm/60 tracking-wider leading-loose mb-12 max-w-md mx-auto">
+          <p className="text-sm text-charcoal/60 tracking-wider leading-loose mb-12 max-w-md mx-auto">
             蒐羅昭和時代的溫柔記憶。<br />
             每一件都是獨一無二的原件。
           </p>
           <Link
             href="/shop"
-            className="inline-block border border-gold text-cream text-xs tracking-[0.3em] px-10 py-4 hover:bg-gold hover:text-ink transition-colors"
+            className="inline-block border border-ink/70 text-ink text-xs tracking-[0.3em] px-10 py-4 hover:bg-ink hover:text-cream transition-colors ease-soft duration-300"
           >
             瀏覽商品
           </Link>
-        </div>
+        </Reveal>
       </section>
 
       {/* Featured products */}
@@ -42,52 +43,53 @@ export default function HomePage() {
           </Link>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-10">
-          {featured.map(product => (
-            <ProductCard
-              key={product.id}
-              product={product}
-              image={getFirstProductImage(product.imageFolder, 'sm')}
-            />
+          {featured.map((product, i) => (
+            <Reveal key={product.id} delay={i * 90}>
+              <ProductCard
+                product={product}
+                image={getFirstProductImage(product.imageFolder, 'sm')}
+              />
+            </Reveal>
           ))}
         </div>
       </section>
 
       {/* Category split */}
-      <section className="grid md:grid-cols-2">
+      <section className="grid md:grid-cols-2 border-y border-stone/60">
         <Link
           href="/shop?cat=%E6%8B%9B%E8%B2%A1%E8%B2%93"
-          className="group relative overflow-hidden bg-ink min-h-64 flex items-end p-10"
+          className="group relative overflow-hidden bg-paper min-h-64 flex items-end p-10 md:border-r border-stone/60"
         >
           <div className="relative z-10">
-            <p className="text-xs tracking-widest text-warm/50 mb-2">LUCKY CATS</p>
-            <p className="font-serif text-2xl md:text-3xl text-cream tracking-wider group-hover:text-gold transition-colors">
+            <p className="text-xs tracking-widest text-charcoal/50 mb-2">LUCKY CATS</p>
+            <p className="font-serif text-2xl md:text-3xl text-ink tracking-wider group-hover:text-gold transition-colors ease-soft">
               招財貓
             </p>
           </div>
-          <div className="absolute bottom-4 right-6 text-warm/20 font-serif text-8xl pointer-events-none select-none">
+          <div className="absolute bottom-4 right-6 text-stone/50 font-serif text-8xl pointer-events-none select-none transition-transform duration-500 ease-soft group-hover:-translate-y-1">
             招
           </div>
         </Link>
         <Link
           href="/shop?cat=%E5%8F%A4%E9%81%93%E5%85%B7%E3%83%BB%E9%9B%9C%E8%B2%A8"
-          className="group relative overflow-hidden bg-charcoal min-h-64 flex items-end p-10"
+          className="group relative overflow-hidden bg-mist min-h-64 flex items-end p-10"
         >
           <div className="relative z-10">
-            <p className="text-xs tracking-widest text-warm/50 mb-2">ANTIQUES</p>
-            <p className="font-serif text-2xl md:text-3xl text-cream tracking-wider group-hover:text-gold transition-colors">
+            <p className="text-xs tracking-widest text-charcoal/50 mb-2">ANTIQUES</p>
+            <p className="font-serif text-2xl md:text-3xl text-ink tracking-wider group-hover:text-gold transition-colors ease-soft">
               古道具・雜貨
             </p>
           </div>
-          <div className="absolute bottom-4 right-6 text-warm/10 font-serif text-8xl pointer-events-none select-none">
+          <div className="absolute bottom-4 right-6 text-stone/40 font-serif text-8xl pointer-events-none select-none transition-transform duration-500 ease-soft group-hover:-translate-y-1">
             古
           </div>
         </Link>
       </section>
 
       {/* About strip */}
-      <section className="bg-paper border-t border-warm">
-        <div className="max-w-2xl mx-auto px-6 py-20 text-center">
-          <p className="text-xs tracking-widest text-warm/50 mb-6">ABOUT</p>
+      <section className="bg-paper">
+        <Reveal as="div" className="max-w-2xl mx-auto px-6 py-20 text-center">
+          <p className="text-xs tracking-widest text-charcoal/50 mb-6">ABOUT</p>
           <p className="font-serif text-xl md:text-2xl text-ink tracking-wider leading-loose mb-6">
             昭和の温度を、<br className="md:hidden" />台灣の日常に。
           </p>
@@ -100,7 +102,7 @@ export default function HomePage() {
           >
             閱讀我們的故事
           </Link>
-        </div>
+        </Reveal>
       </section>
     </>
   )

@@ -43,14 +43,14 @@ export default function CartPage() {
   if (items.length === 0) {
     return (
       <main className="min-h-screen">
-        <div className="bg-ink text-cream py-12 px-6">
+        <div className="bg-paper border-b border-stone/60 py-12 px-6">
           <div className="max-w-2xl mx-auto">
-            <p className="text-xs tracking-widest text-warm/50 mb-2">CART</p>
+            <p className="text-xs tracking-widest text-charcoal/50 mb-2">CART</p>
             <h1 className="font-serif text-3xl tracking-widest">購物車</h1>
           </div>
         </div>
         <div className="max-w-2xl mx-auto px-6 py-24 text-center">
-          <p className="text-warm tracking-widest mb-8">購物車是空的</p>
+          <p className="text-charcoal/50 tracking-widest mb-8">購物車是空的</p>
           <Link
             href="/shop"
             className="inline-block py-3 px-8 bg-ink text-cream text-sm font-serif tracking-widest hover:bg-charcoal transition-colors"
@@ -65,9 +65,9 @@ export default function CartPage() {
   return (
     <main className="min-h-screen">
       {/* Hero bar */}
-      <div className="bg-ink text-cream py-12 px-6">
+      <div className="bg-paper border-b border-stone/60 py-12 px-6">
         <div className="max-w-2xl mx-auto">
-          <p className="text-xs tracking-widest text-warm/50 mb-2">CART</p>
+          <p className="text-xs tracking-widest text-charcoal/50 mb-2">CART</p>
           <h1 className="font-serif text-3xl tracking-widest">購物車</h1>
         </div>
       </div>
@@ -78,7 +78,7 @@ export default function CartPage() {
           {items.map(item => (
             <li key={item.productId} className="py-6 flex gap-5 items-start">
               {/* Image */}
-              <div className="w-20 h-20 bg-ink shrink-0 overflow-hidden">
+              <div className="w-20 h-20 bg-warm/30 shrink-0 overflow-hidden">
                 {item.imageSrc ? (
                   <img
                     src={item.imageSrc}
@@ -87,7 +87,7 @@ export default function CartPage() {
                   />
                 ) : (
                   <div className="w-full h-full flex items-center justify-center">
-                    <span className="font-serif text-warm/30 text-xl">招</span>
+                    <span className="font-serif text-stone text-xl">招</span>
                   </div>
                 )}
               </div>
@@ -101,7 +101,7 @@ export default function CartPage() {
               {/* Remove */}
               <button
                 onClick={() => removeItem(item.productId)}
-                className="text-warm hover:text-vermillion transition-colors text-xs tracking-wider shrink-0"
+                className="text-charcoal/50 hover:text-vermillion transition-colors text-xs tracking-wider shrink-0"
               >
                 移除
               </button>
@@ -124,7 +124,7 @@ export default function CartPage() {
             <span>NT$ {(totalPrice + shipping).toLocaleString()}</span>
           </div>
           {shipping > 0 && (
-            <p className="text-xs text-warm/60 text-right">
+            <p className="text-xs text-charcoal/50 text-right">
               再購買 NT$ {(2000 - totalPrice).toLocaleString()} 即享免運
             </p>
           )}
@@ -143,7 +143,7 @@ export default function CartPage() {
           {isPending ? '正在前往付款⋯' : '前往付款（綠界 ECPay）'}
         </button>
 
-        <div className="flex gap-4 text-xs text-warm/50 justify-center mb-8">
+        <div className="flex gap-4 text-xs text-charcoal/50 justify-center mb-8">
           <span>Visa / Mastercard / JCB</span>
           <span>·</span>
           <span>ATM 轉帳</span>
@@ -157,7 +157,7 @@ export default function CartPage() {
           </Link>
           <button
             onClick={clear}
-            className="text-warm/60 hover:text-vermillion text-xs transition-colors"
+            className="text-charcoal/50 hover:text-vermillion text-xs transition-colors"
           >
             清空購物車
           </button>

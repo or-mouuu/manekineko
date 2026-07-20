@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { fetchBlogPosts } from '@/lib/content'
+import Reveal from '@/components/Reveal'
 
 export const revalidate = 120   // 部落格更新後 2 分鐘內生效
 
@@ -15,9 +16,9 @@ export default async function BlogPage() {
   return (
     <main className="min-h-screen">
       {/* Hero */}
-      <div className="bg-ink text-cream py-12 px-6">
+      <div className="bg-paper border-b border-stone/60 py-12 px-6">
         <div className="max-w-6xl mx-auto">
-          <p className="text-xs tracking-widest text-warm/50 mb-2">BLOG</p>
+          <p className="text-xs tracking-widest text-charcoal/50 mb-2">BLOG</p>
           <h1 className="font-serif text-3xl md:text-4xl tracking-widest">部落格</h1>
         </div>
       </div>
@@ -25,18 +26,19 @@ export default async function BlogPage() {
       {/* Posts */}
       <div className="max-w-4xl mx-auto px-6 py-16">
         {posts.length === 0 ? (
-          <p className="text-center text-warm py-24 tracking-widest">近期文章籌備中</p>
+          <p className="text-center text-charcoal/50 py-24 tracking-widest">近期文章籌備中</p>
         ) : (
-          <div className="divide-y divide-warm">
-            {posts.map(post => (
-              <article key={post.id} className="py-10 group">
+          <div className="divide-y divide-stone/60">
+            {posts.map((post, i) => (
+              <Reveal key={post.id} delay={Math.min(i, 6) * 70}>
+              <article className="py-10 group">
                 <Link href={`/blog/${post.slug}`}>
                   <div className="flex items-center gap-3 mb-3">
-                    <span className="text-xs text-warm/60 tracking-wider">{post.category}</span>
+                    <span className="text-xs text-charcoal/50 tracking-wider">{post.category}</span>
                     {post.publishedAt && (
                       <>
-                        <span className="text-warm/30">·</span>
-                        <time className="text-xs text-warm/40" dateTime={post.publishedAt}>
+                        <span className="text-stone">·</span>
+                        <time className="text-xs text-charcoal/40" dateTime={post.publishedAt}>
                           {new Date(post.publishedAt).toLocaleDateString('zh-TW', {
                             year: 'numeric', month: 'long', day: 'numeric',
                           })}
@@ -55,6 +57,7 @@ export default async function BlogPage() {
                   </span>
                 </Link>
               </article>
+              </Reveal>
             ))}
           </div>
         )}

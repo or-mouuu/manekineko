@@ -13,6 +13,7 @@ export interface Product {
   size: string
   description: string
   imageFolder: string
+  imageUrls?: string[] | null  // Cloudinary 或其他 CDN 網址（優先於 imageFolder）
   published: boolean
 }
 

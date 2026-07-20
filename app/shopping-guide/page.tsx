@@ -58,9 +58,9 @@ export default function ShoppingGuidePage() {
   return (
     <main className="min-h-screen">
       {/* Hero */}
-      <div className="bg-ink text-cream py-12 px-6">
+      <div className="bg-paper border-b border-stone/60 py-12 px-6">
         <div className="max-w-2xl mx-auto">
-          <p className="text-xs tracking-widest text-warm/50 mb-2">GUIDE</p>
+          <p className="text-xs tracking-widest text-charcoal/50 mb-2">GUIDE</p>
           <h1 className="font-serif text-3xl md:text-4xl tracking-widest">購物須知</h1>
         </div>
       </div>

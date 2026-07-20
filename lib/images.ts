@@ -1,5 +1,6 @@
 import { readFileSync, existsSync } from 'fs'
 import path from 'path'
+import type { Product } from './types'
 
 interface ManifestImage {
   original: string
@@ -53,3 +54,35 @@ export function getFirstProductImage(folder: string, size: ImageSize = 'md'): Pr
   const images = getProductImages(folder, size)
   return images[0] ?? null
 }
+
+// Cloudinary URL → 加入尺寸與格式轉換參數
+function cloudinarySet(url: string, alt: string, size: ImageSize): ProductImageSet {
+  const sizeMap = { sm: 'w_450', md: 'w_900', lg: 'w_1800' }
+  if (url.includes('res.cloudinary.com/') && url.includes('/upload/')) {
+    const [base, rest] = url.split('/upload/')
+    return {
+      avif: `${base}/upload/${sizeMap[size]},f_avif,q_auto/${rest}`,
+      webp: `${base}/upload/${sizeMap[size]},f_webp,q_auto/${rest}`,
+      alt,
+    }
+  }
+  return { avif: url, webp: url, alt }
+}
+
+// 優先使用 imageUrls（Cloudinary），fallback 到本地資料夾
+export function getProductFirstImage(product: Product, size: ImageSize = 'md'): ProductImageSet | null {
+  if (product.imageUrls?.length) {
+    return cloudinarySet(product.imageUrls[0], product.name, size)
+  }
+  return getFirstProductImage(product.imageFolder, size)
+}
+
+export function getProductAllImages(product: Product, size: ImageSize = 'md'): ProductImageSet[] {
+  if (product.imageUrls?.length) {
+    return product.imageUrls.map((url, i) =>
+      cloudinarySet(url, `${product.name} 圖片 ${i + 1}`, size)
+    )
+  }
+  return getProductImages(product.imageFolder, size)
+}
+

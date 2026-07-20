@@ -11,7 +11,7 @@ export default function ProductCard({ product, image }: Props) {
   return (
     <Link href={`/shop/${product.id}`} className="group block">
       {/* Image */}
-      <div className="aspect-square bg-ink overflow-hidden mb-3 relative">
+      <div className="aspect-square bg-warm/30 overflow-hidden mb-3 relative transition-shadow duration-500 ease-soft group-hover:shadow-[0_12px_30px_-12px_rgba(60,53,48,0.35)]">
         {image ? (
           <picture>
             <source srcSet={image.avif} type="image/avif" />
@@ -19,18 +19,18 @@ export default function ProductCard({ product, image }: Props) {
             <img
               src={image.webp}
               alt={product.name}
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              className="w-full h-full object-cover transition-transform duration-700 ease-soft group-hover:scale-105"
             />
           </picture>
         ) : (
           <div className="w-full h-full flex items-center justify-center">
-            <span className="font-serif text-warm/30 text-3xl">招</span>
+            <span className="font-serif text-stone text-3xl">招</span>
           </div>
         )}
 
         {product.stock === 'out' && (
-          <div className="absolute inset-0 bg-ink/60 flex items-center justify-center">
-            <span className="text-warm/80 text-xs tracking-widest">已售完</span>
+          <div className="absolute inset-0 bg-ink/50 flex items-center justify-center">
+            <span className="text-cream/90 text-xs tracking-widest">已售完</span>
           </div>
         )}
       </div>

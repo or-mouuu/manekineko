@@ -24,6 +24,10 @@ function propCheckbox(prop: any): boolean {
 function propDate(prop: any): string {
   return prop?.date?.start ?? ''
 }
+function parseUrls(text: string): string[] | null {
+  const urls = text.split(/[\n,]/).map(u => u.trim()).filter(u => u.startsWith('http'))
+  return urls.length > 0 ? urls : null
+}
 
 function toStock(value: string): Stock {
   if (value === '數量有限') return 'limited'
@@ -56,6 +60,7 @@ export async function getProductsFromNotion(): Promise<Product[]> {
         size:        propText(p['尺寸']),
         description: propText(p['商品文案']),
         imageFolder: propText(p['圖片資料夾']),
+        imageUrls:   parseUrls(propText(p['商品圖片網址'])),
         published:   propCheckbox(p['上架']),
       }
     })

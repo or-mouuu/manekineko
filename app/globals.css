@@ -16,3 +16,19 @@ h1, h2, h3, h4 {
 img {
   display: block;
 }
+
+/* 尊重「減少動態」：關閉所有動畫與轉場，並讓捲動淡入內容直接顯示 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

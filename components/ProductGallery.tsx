@@ -13,8 +13,8 @@ export default function ProductGallery({ images, productName }: Props) {
 
   if (images.length === 0) {
     return (
-      <div className="aspect-square bg-ink flex items-center justify-center">
-        <span className="font-serif text-warm/20 text-6xl">招</span>
+      <div className="aspect-square bg-warm/30 flex items-center justify-center">
+        <span className="font-serif text-stone text-6xl">招</span>
       </div>
     )
   }
@@ -23,15 +23,15 @@ export default function ProductGallery({ images, productName }: Props) {
 
   return (
     <div className="space-y-3">
-      {/* Main image */}
-      <div className="aspect-square bg-ink overflow-hidden">
-        <picture>
+      {/* Main image：切換時交叉淡入 */}
+      <div className="aspect-square bg-warm/30 overflow-hidden">
+        <picture key={current}>
           <source srcSet={img.avif} type="image/avif" />
           <source srcSet={img.webp} type="image/webp" />
           <img
             src={img.webp}
             alt={`${productName} — ${img.alt}`}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover animate-fade-in"
           />
         </picture>
       </div>
@@ -43,8 +43,8 @@ export default function ProductGallery({ images, productName }: Props) {
             <button
               key={i}
               onClick={() => setCurrent(i)}
-              className={`aspect-square bg-ink overflow-hidden border-2 transition-colors ${
-                i === current ? 'border-gold' : 'border-transparent hover:border-warm'
+              className={`aspect-square bg-warm/30 overflow-hidden border-2 transition-colors ease-soft ${
+                i === current ? 'border-gold' : 'border-transparent hover:border-stone'
               }`}
             >
               <picture>
