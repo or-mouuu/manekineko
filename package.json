@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "convert-images": "node scripts/convert-images.mjs",
-    "style-images": "node scripts/style-backgrounds.mjs"
+    "style-images": "node scripts/style-backgrounds.mjs",
+    "convert-styled": "node scripts/convert-styled.mjs"
   },
   "dependencies": {
     "@google/genai": "^1.52.0",

@@ -19,12 +19,14 @@ interface ManifestEntry {
 let _manifest: ManifestEntry[] | null = null
 
 function loadManifest(): ManifestEntry[] {
-  if (_manifest) return _manifest
+  // 正式環境快取；開發環境每次重讀，跑完 convert-styled 直接重整瀏覽器即可看到
+  if (_manifest && process.env.NODE_ENV === 'production') return _manifest
   const manifestPath = path.join(process.cwd(), 'public/images/products/manifest.json')
   if (!existsSync(manifestPath)) return []
   try {
-    _manifest = JSON.parse(readFileSync(manifestPath, 'utf-8'))
-    return _manifest ?? []
+    const data: ManifestEntry[] = JSON.parse(readFileSync(manifestPath, 'utf-8'))
+    _manifest = data
+    return data ?? []
   } catch {
     return []
   }
