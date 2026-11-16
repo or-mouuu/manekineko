@@ -1,5 +1,5 @@
 import crypto from 'crypto'
-import type { CartItem } from './cart'
+import { formatTaipei, taipeiParts } from './time'
 
 const IS_STAGING = process.env.ECPAY_USE_STAGING !== 'false'
 
@@ -45,16 +45,19 @@ export function verifyCheckMacValue(
   return computed === expected
 }
 
-function formatDate(d: Date): string {
-  const p = (n: number, l = 2) => String(n).padStart(l, '0')
-  return `${d.getFullYear()}/${p(d.getMonth() + 1)}/${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`
-}
+const TRADE_NO_ALPHABET = '0123456789ABCDEFGHJKLMNPQRSTUVWXYZ'
 
-function generateTradeNo(): string {
-  const p = (n: number, l = 2) => String(n).padStart(l, '0')
-  const d = new Date()
-  // MNK + 14 digits = 17 chars（ECPay 上限 20 chars）
-  return `MNK${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}`
+/**
+ * 產生訂單編號（MerchantTradeNo）：
+ * MN + 臺灣時間 yyMMddHHmmss（12 碼）+ 6 碼隨機英數 = 20 碼，符合綠界 20 碼英數上限。
+ * 隨機碼約 34^6 ≈ 15 億種組合，同一秒內碰撞機率極低；建立訂單時仍會再檢查是否已存在。
+ */
+export function generateTradeNo(now: Date = new Date()): string {
+  const t = taipeiParts(now)
+  const bytes = crypto.randomBytes(6)
+  let rand = ''
+  for (const b of bytes) rand += TRADE_NO_ALPHABET[b % TRADE_NO_ALPHABET.length]
+  return `MN${t.year.slice(2)}${t.month}${t.day}${t.hour}${t.minute}${t.second}${rand}`
 }
 
 export interface ECPayFormData {
@@ -62,27 +65,36 @@ export interface ECPayFormData {
   params: Record<string, string>
 }
 
-export function buildECPayFormData(items: CartItem[]): ECPayFormData {
+export interface ECPayOrderInput {
+  merchantTradeNo: string
+  createdAt: Date
+  total: number
+  lines: { name: string; quantity: number }[]
+}
+
+/** 綠界 ItemName 上限 400 字元，超過時截斷 */
+function buildItemName(lines: ECPayOrderInput['lines']): string {
+  const name = lines.map(l => `${l.name.replace(/#/g, ' ')} x${l.quantity}`).join('#')
+  return name.length > 200 ? `${name.slice(0, 197)}...` : name
+}
+
+export function buildECPayFormData(order: ECPayOrderInput, baseUrl: string): ECPayFormData {
   const merchantId = process.env.ECPAY_MERCHANT_ID!
   const hashKey = process.env.ECPAY_HASH_KEY!
   const hashIV = process.env.ECPAY_HASH_IV!
-  const baseUrl = (process.env.NEXT_PUBLIC_BASE_URL ?? 'http://localhost:3000').replace(/\/$/, '')
-
-  const totalAmount = items.reduce((sum, i) => sum + i.price * i.quantity, 0)
-  // ECPay 商品名用 # 分隔，單一商品不超過 50 字
-  const itemName = items.map(i => `${i.name} x${i.quantity}`).join('#')
+  const base = baseUrl.replace(/\/$/, '')
 
   const params: Record<string, string> = {
     MerchantID:        merchantId,
-    MerchantTradeNo:   generateTradeNo(),
-    MerchantTradeDate: formatDate(new Date()),
+    MerchantTradeNo:   order.merchantTradeNo,
+    MerchantTradeDate: formatTaipei(order.createdAt),
     PaymentType:       'aio',
-    TotalAmount:       String(totalAmount),
+    TotalAmount:       String(order.total),
     TradeDesc:         '招貓堂商品訂購',
-    ItemName:          itemName,
-    ReturnURL:         `${baseUrl}/api/ecpay/notify`,   // ECPay 非同步通知（伺服器收）
-    OrderResultURL:    `${baseUrl}/thank-you`,            // 瀏覽器跳轉（付款後）
-    ChoosePayment:     'ALL',
+    ItemName:          buildItemName(order.lines),
+    ReturnURL:         `${base}/api/ecpay/notify`,   // 綠界伺服器端付款結果通知
+    OrderResultURL:    `${base}/thank-you`,           // 瀏覽器跳轉（付款後）
+    ChoosePayment:     'Credit',                      // 第一版只開信用卡
     EncryptType:       '1',
   }
 

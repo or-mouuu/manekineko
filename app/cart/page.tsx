@@ -10,13 +10,20 @@ export default function CartPage() {
   const [isPending, startTransition] = useTransition()
   const [error, setError] = useState<string | null>(null)
 
-  const shipping = totalPrice >= 2000 ? 0 : 100
+  // 售價已含運，運費固定 0（金額以伺服器重新查價為準）
+  const shipping = 0
 
   const handleCheckout = () => {
     setError(null)
     startTransition(async () => {
       try {
-        const { url, params } = await startCheckout(items)
+        // 只送商品 ID；價格由伺服器向 Notion 重新查詢
+        const result = await startCheckout(items.map(i => ({ productId: i.productId, quantity: 1 })))
+        if (!result.ok) {
+          setError(result.error)
+          return
+        }
+        const { url, params } = result.form
 
         // 建立隱藏表單，自動送出到 ECPay
         const form = document.createElement('form')
