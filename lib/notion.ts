@@ -6,23 +6,35 @@ const notion = new Client({ auth: process.env.NOTION_SECRET })
 
 // ── 屬性存取 helpers ──────────────────────────────────────────────────────────
 
-function propTitle(prop: any): string {
-  return prop?.title?.map((r: any) => r.plain_text).join('') ?? ''
+// Notion 屬性為多型別 union，這裡只取用需要的欄位，以寬鬆型別讀取（缺值時回傳預設值）
+type RichText = { plain_text: string }
+type LooseProp = {
+  title?: RichText[]
+  rich_text?: RichText[]
+  number?: number | null
+  select?: { name?: string } | null
+  checkbox?: boolean
+  date?: { start?: string } | null
+} | undefined
+
+function propTitle(prop: unknown): string {
+  return (prop as LooseProp)?.title?.map((r) => r.plain_text).join('') ?? ''
 }
-function propText(prop: any): string {
-  return prop?.rich_text?.map((r: any) => r.plain_text).join('') ?? ''
+function propText(prop: unknown): string {
+  return (prop as LooseProp)?.rich_text?.map((r) => r.plain_text).join('') ?? ''
 }
-function propNumber(prop: any): number | null {
-  return typeof prop?.number === 'number' ? prop.number : null
+function propNumber(prop: unknown): number | null {
+  const n = (prop as LooseProp)?.number
+  return typeof n === 'number' ? n : null
 }
-function propSelect(prop: any): string {
-  return prop?.select?.name ?? ''
+function propSelect(prop: unknown): string {
+  return (prop as LooseProp)?.select?.name ?? ''
 }
-function propCheckbox(prop: any): boolean {
-  return prop?.checkbox ?? false
+function propCheckbox(prop: unknown): boolean {
+  return (prop as LooseProp)?.checkbox ?? false
 }
-function propDate(prop: any): string {
-  return prop?.date?.start ?? ''
+function propDate(prop: unknown): string {
+  return (prop as LooseProp)?.date?.start ?? ''
 }
 function parseUrls(text: string): string[] | null {
   const urls = text.split(/[\n,]/).map(u => u.trim()).filter(u => u.startsWith('http'))

@@ -20,6 +20,8 @@ export default function Reveal({ children, delay = 0, className = '', as = 'div'
   const [shown, setShown] = useState(false)
 
   useEffect(() => {
+    // 刻意在掛載後才切換狀態，確保 SSR 輸出與首次 hydration 一致（內容先可見）
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMounted(true)
     const el = ref.current
     if (!el) return
