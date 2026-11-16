@@ -25,6 +25,17 @@ export default function AddToCartButton({ product, imageSrc }: Props) {
     )
   }
 
+  if (!product.orderable) {
+    return (
+      <div className="w-full py-4 bg-warm/30 text-charcoal/60 text-sm tracking-wider text-center">
+        暫不開放線上訂購
+        {product.unorderableReason && (
+          <span className="block text-xs mt-1 text-charcoal/50">{product.unorderableReason}</span>
+        )}
+      </div>
+    )
+  }
+
   if (inCart) {
     return (
       <button

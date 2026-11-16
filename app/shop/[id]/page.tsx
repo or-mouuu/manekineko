@@ -80,6 +80,12 @@ export default async function ProductPage({ params }: PageProps) {
             <AddToCartButton product={product} imageSrc={firstImageSrc} />
           </div>
 
+          {product.isDemo && (
+            <p className="text-xs text-charcoal/50 text-center mb-6 tracking-wide">
+              此為示範商品資料（尚未連接 Notion）。
+            </p>
+          )}
+
           {product.stock === 'out' && (
             <p className="text-xs text-charcoal/50 text-center mb-6 tracking-wide">
               如有補貨需求歡迎來信詢問

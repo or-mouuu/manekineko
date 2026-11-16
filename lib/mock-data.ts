@@ -1,6 +1,6 @@
-import type { Product, BlogPost } from './types'
+import type { RawProduct, BlogPost } from './types'
 
-export const MOCK_PRODUCTS: Product[] = [
+export const MOCK_PRODUCTS: RawProduct[] = [
   {
     id: '01', name: '七福神小偷貓（小）', slug: '01',
     category: '招財貓', price: 980, salePrice: null, stock: 'in',
@@ -248,7 +248,7 @@ export function getProductsByCategory(category?: string) {
   return MOCK_PRODUCTS.filter(p => p.category === category)
 }
 
-export function getRelatedProducts(product: Product, count = 4) {
+export function getRelatedProducts(product: RawProduct, count = 4) {
   return MOCK_PRODUCTS
     .filter(p => p.id !== product.id && p.category === product.category)
     .slice(0, count)

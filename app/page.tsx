@@ -1,11 +1,13 @@
 import Link from 'next/link'
-import { MOCK_PRODUCTS } from '@/lib/mock-data'
-import { getFirstProductImage } from '@/lib/images'
+import { fetchProducts } from '@/lib/content'
+import { getProductFirstImage } from '@/lib/images'
 import ProductCard from '@/components/ProductCard'
 import Reveal from '@/components/Reveal'
 
-export default function HomePage() {
-  const featured = MOCK_PRODUCTS.slice(0, 4)
+export const revalidate = 60   // 與商店頁一致，從 Notion 讀取商品
+
+export default async function HomePage() {
+  const featured = (await fetchProducts()).slice(0, 4)
 
   return (
     <>
@@ -47,7 +49,7 @@ export default function HomePage() {
             <Reveal key={product.id} delay={i * 90}>
               <ProductCard
                 product={product}
-                image={getFirstProductImage(product.imageFolder, 'sm')}
+                image={getProductFirstImage(product, 'sm')}
               />
             </Reveal>
           ))}

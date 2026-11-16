@@ -1,6 +1,7 @@
 import { Client } from '@notionhq/client'
 import type { PageObjectResponse } from '@notionhq/client/build/src/api-endpoints'
-import type { Product, BlogPost, Stock, Category } from './types'
+import type { Product, RawProduct, BlogPost, Stock, Category } from './types'
+import { evaluateOrderable } from './orderability'
 
 const notion = new Client({ auth: process.env.NOTION_SECRET })
 
@@ -49,33 +50,90 @@ function toStock(value: string): Stock {
 
 // ── 商品 ─────────────────────────────────────────────────────────────────────
 
+/** 庫存欄位名稱與「售完」選項（付款成功後標記售完時沿用） */
+export const STOCK_PROPERTY = '庫存'
+export const STOCK_SOLD_OUT = '售完'
+
+/** 可為 select 或文字欄位的值 */
+function propSelectOrText(prop: unknown): string {
+  return propSelect(prop) || propText(prop)
+}
+
+async function queryAllPages(
+  args: Omit<Parameters<typeof notion.databases.query>[0], 'start_cursor' | 'page_size'>,
+): Promise<PageObjectResponse[]> {
+  const pages: PageObjectResponse[] = []
+  let cursor: string | undefined
+  do {
+    const res = await notion.databases.query({
+      ...args,
+      page_size: 100,
+      ...(cursor ? { start_cursor: cursor } : {}),
+    })
+    pages.push(...res.results.filter(
+      (r): r is PageObjectResponse => r.object === 'page' && 'properties' in r,
+    ))
+    cursor = res.has_more ? (res.next_cursor ?? undefined) : undefined
+  } while (cursor)
+  return pages
+}
+
 export async function getProductsFromNotion(): Promise<Product[]> {
-  const response = await notion.databases.query({
+  const pages = await queryAllPages({
     database_id: process.env.NOTION_PRODUCTS_DB_ID!,
     filter: { property: '上架', checkbox: { equals: true } },
     sorts: [{ property: '商品ID', direction: 'ascending' }],
   })
 
-  return response.results
-    .filter((r): r is PageObjectResponse => r.object === 'page' && 'properties' in r)
-    .map(page => {
-      const p = page.properties
-      return {
-        id:          propText(p['商品ID']) || page.id,
-        name:        propTitle(p['商品名稱']),
-        slug:        propText(p['商品ID']) || page.id,
-        category:    propSelect(p['分類']) as Category,
-        price:       propNumber(p['售價（NT$）']) ?? 0,
-        salePrice:   propNumber(p['特價（NT$）']),
-        stock:       toStock(propSelect(p['庫存'])),
-        material:    propText(p['材質']),
-        size:        propText(p['尺寸']),
-        description: propText(p['商品文案']),
-        imageFolder: propText(p['圖片資料夾']),
-        imageUrls:   parseUrls(propText(p['商品圖片網址'])),
-        published:   propCheckbox(p['上架']),
-      }
-    })
+  const raw: RawProduct[] = pages.map(page => {
+    const p = page.properties
+    const orderableProp = p['可下單'] as LooseProp
+    return {
+      id:          propText(p['商品ID']) || page.id,
+      name:        propTitle(p['商品名稱']),
+      slug:        propText(p['商品ID']) || page.id,
+      category:    propSelect(p['分類']) as Category,
+      price:       propNumber(p['售價（NT$）']) ?? 0,
+      salePrice:   propNumber(p['特價（NT$）']),
+      stock:       toStock(propSelect(p[STOCK_PROPERTY])),
+      material:    propText(p['材質']),
+      size:        propText(p['尺寸']),
+      description: propText(p['商品文案']),
+      imageFolder: propText(p['圖片資料夾']),
+      imageUrls:   parseUrls(propText(p['商品圖片網址'])),
+      published:   propCheckbox(p['上架']),
+      pageId:      page.id,
+      shippingRule: propSelectOrText(p['配送規則']),
+      // 「可下單」欄位為可選；欄位不存在時保持 undefined，改依售價與配送規則判斷
+      orderableFlag: orderableProp && typeof orderableProp.checkbox === 'boolean'
+        ? orderableProp.checkbox
+        : undefined,
+    }
+  })
+
+  // 商品ID 重複檢查：重複者記錄錯誤並全部排除下單（避免查價或標售完對錯商品）
+  const counts = new Map<string, number>()
+  raw.forEach(r => counts.set(r.id, (counts.get(r.id) ?? 0) + 1))
+  const dupIds = [...counts].filter(([, n]) => n > 1).map(([id]) => id)
+  if (dupIds.length > 0) {
+    console.error('[notion] 商品ID 重複，已排除下單：', dupIds.join(', '))
+  }
+
+  return raw.map(r => {
+    const product = evaluateOrderable(r)
+    if (counts.get(r.id)! > 1) {
+      return { ...product, orderable: false, unorderableReason: '商品ID重複，請店主修正' }
+    }
+    return product
+  })
+}
+
+/** 付款成功後將商品標為售完（庫存欄位設為「售完」） */
+export async function markProductSoldOut(pageId: string): Promise<void> {
+  await notion.pages.update({
+    page_id: pageId,
+    properties: { [STOCK_PROPERTY]: { select: { name: STOCK_SOLD_OUT } } },
+  })
 }
 
 // ── 部落格列表 ────────────────────────────────────────────────────────────────
