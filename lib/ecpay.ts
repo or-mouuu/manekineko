@@ -42,8 +42,21 @@ export function verifyCheckMacValue(
     process.env.ECPAY_HASH_KEY!,
     process.env.ECPAY_HASH_IV!,
   )
-  return computed === expected
+  return timingSafeEqualHex(computed, String(expected ?? '').toUpperCase())
 }
+
+/** 固定時間比對，避免以回應時間推測檢查碼 */
+function timingSafeEqualHex(a: string, b: string): boolean {
+  const ba = Buffer.from(a, 'utf8')
+  const bb = Buffer.from(b, 'utf8')
+  if (ba.length !== bb.length) {
+    crypto.timingSafeEqual(ba, ba) // 長度不同時仍執行一次比對，降低時間差
+    return false
+  }
+  return crypto.timingSafeEqual(ba, bb)
+}
+
+export const IS_ECPAY_STAGING = IS_STAGING
 
 const TRADE_NO_ALPHABET = '0123456789ABCDEFGHJKLMNPQRSTUVWXYZ'
 
