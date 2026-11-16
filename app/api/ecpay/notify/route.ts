@@ -114,7 +114,13 @@ async function markSoldOut(order: Order) {
   }
 }
 
-/** 付款成功後續動作（通知於階段 6 加入） */
+/** 付款成功後續動作：訂單已存檔，再發通知；通知失敗只記錄，不影響回 1|OK */
 async function afterPaid(no: string) {
   console.log('[ECPay notify] 付款成功', no)
+  try {
+    const { notifyOrderPaid } = await import('@/lib/notify')
+    await notifyOrderPaid(no)
+  } catch (err) {
+    console.error('[ECPay notify] 通知發送流程錯誤（可用管理 API 重送）', no, err)
+  }
 }
