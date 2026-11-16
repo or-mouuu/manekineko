@@ -106,7 +106,8 @@ export function buildECPayFormData(order: ECPayOrderInput, baseUrl: string): ECP
     TradeDesc:         '招貓堂商品訂購',
     ItemName:          buildItemName(order.lines),
     ReturnURL:         `${base}/api/ecpay/notify`,   // 綠界伺服器端付款結果通知
-    OrderResultURL:    `${base}/thank-you`,           // 瀏覽器跳轉（付款後）
+    // 瀏覽器付款後以 POST 回到此 route，再 303 轉址到 /thank-you?order=...
+    OrderResultURL:    `${base}/api/ecpay/result`,
     ChoosePayment:     'Credit',                      // 第一版只開信用卡
     EncryptType:       '1',
   }

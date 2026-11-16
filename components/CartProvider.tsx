@@ -44,7 +44,7 @@ export function useCart() {
   return ctx
 }
 
-const STORAGE_KEY = 'manekineko-cart'
+export const STORAGE_KEY = 'manekineko-cart'
 
 export default function CartProvider({ children }: { children: React.ReactNode }) {
   const [state, dispatch] = useReducer(reducer, { items: [] })

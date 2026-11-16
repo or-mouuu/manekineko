@@ -14,9 +14,6 @@ export default function CartPage() {
   const [formValue, setFormValue] = useState<CheckoutFormInput>({ shippingMethod: 'seven' })
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({})
 
-  // 售價已含運，運費固定 0（金額以伺服器重新查價為準）
-  const shipping = 0
-
   const handleCheckout = () => {
     setError(null)
     setFieldErrors({})
@@ -131,19 +128,11 @@ export default function CartPage() {
             <span className="text-charcoal/60">商品小計</span>
             <span>NT$ {totalPrice.toLocaleString()}</span>
           </div>
-          <div className="flex justify-between text-sm">
-            <span className="text-charcoal/60">運費</span>
-            <span>{shipping === 0 ? '免運費' : `NT$ ${shipping}`}</span>
-          </div>
           <div className="flex justify-between font-serif text-lg pt-3 border-t border-warm">
             <span>合計</span>
-            <span>NT$ {(totalPrice + shipping).toLocaleString()}</span>
+            <span>NT$ {totalPrice.toLocaleString()}</span>
           </div>
-          {shipping > 0 && (
-            <p className="text-xs text-charcoal/50 text-right">
-              再購買 NT$ {(2000 - totalPrice).toLocaleString()} 即享免運
-            </p>
-          )}
+          <p className="text-xs text-charcoal/50 text-right">售價已含運，實際金額以結帳時確認為準</p>
         </div>
 
         <CheckoutForm value={formValue} onChange={setFormValue} errors={fieldErrors} />
@@ -162,11 +151,7 @@ export default function CartPage() {
         </button>
 
         <div className="flex gap-4 text-xs text-charcoal/50 justify-center mb-8">
-          <span>Visa / Mastercard / JCB</span>
-          <span>·</span>
-          <span>ATM 轉帳</span>
-          <span>·</span>
-          <span>超商代碼</span>
+          <span>僅接受信用卡付款（Visa / Mastercard / JCB）</span>
         </div>
 
         <div className="flex justify-between items-center text-sm">
@@ -184,7 +169,8 @@ export default function CartPage() {
         {/* Notes */}
         <div className="mt-10 p-4 bg-warm/20 text-xs text-charcoal/60 leading-loose space-y-1">
           <p>・ 點擊「前往付款」後將跳轉至綠界科技安全付款頁面。</p>
-          <p>・ 所有商品均為日本老件，數量有限，下訂後請盡速完成付款。</p>
+          <p>・ 所有商品均為日本老件，多為唯一件，以付款完成的順序為準。</p>
+          <p>・ 售價已含運，提供 7-ELEVEN 取貨或郵局寄送。</p>
           <p>・ 如有任何問題請來信 or.mouuu@gmail.com</p>
         </div>
       </div>
