@@ -4,3 +4,5 @@ node_modules/
 .DS_Store
 *.tsbuildinfo
 next-env.d.ts
+# 本機開發用訂單檔（含個資，不可提交）
+.data/

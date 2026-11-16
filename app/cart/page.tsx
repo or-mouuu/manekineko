@@ -4,23 +4,32 @@ import { useState, useTransition } from 'react'
 import Link from 'next/link'
 import { useCart } from '@/components/CartProvider'
 import { startCheckout } from '@/app/actions/checkout'
+import CheckoutForm from '@/components/CheckoutForm'
+import type { CheckoutFormInput } from '@/lib/orders/validate'
 
 export default function CartPage() {
   const { items, removeItem, clear, totalPrice } = useCart()
   const [isPending, startTransition] = useTransition()
   const [error, setError] = useState<string | null>(null)
+  const [formValue, setFormValue] = useState<CheckoutFormInput>({ shippingMethod: 'seven' })
+  const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({})
 
   // 售價已含運，運費固定 0（金額以伺服器重新查價為準）
   const shipping = 0
 
   const handleCheckout = () => {
     setError(null)
+    setFieldErrors({})
     startTransition(async () => {
       try {
         // 只送商品 ID；價格由伺服器向 Notion 重新查詢
-        const result = await startCheckout(items.map(i => ({ productId: i.productId, quantity: 1 })))
+        const result = await startCheckout(
+          items.map(i => ({ productId: i.productId, quantity: 1 })),
+          formValue,
+        )
         if (!result.ok) {
           setError(result.error)
+          setFieldErrors(result.fieldErrors ?? {})
           return
         }
         const { url, params } = result.form
@@ -136,6 +145,8 @@ export default function CartPage() {
             </p>
           )}
         </div>
+
+        <CheckoutForm value={formValue} onChange={setFormValue} errors={fieldErrors} />
 
         {error && (
           <p className="text-xs text-vermillion mb-4 text-center">{error}</p>
