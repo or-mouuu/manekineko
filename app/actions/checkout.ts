@@ -5,17 +5,12 @@ import { priceCart, CheckoutError, type CheckoutRequestItem } from '@/lib/pricin
 import { getOrderStore, type Order } from '@/lib/orders'
 import { validateCheckoutForm, type CheckoutFormInput } from '@/lib/orders/validate'
 import { isoTaipei } from '@/lib/time'
+import { checkCheckoutEnv } from '@/lib/env'
 
 export type CheckoutResult =
   | { ok: true; form: ECPayFormData; merchantTradeNo: string }
   | { ok: false; error: string; fieldErrors?: Record<string, string> }
 
-function getBaseUrl(): string | null {
-  const url = process.env.NEXT_PUBLIC_BASE_URL?.trim()
-  if (url) return url
-  // 正式環境不得預設成 localhost
-  return process.env.NODE_ENV === 'production' ? null : 'http://localhost:3000'
-}
 
 /**
  * 結帳流程：
@@ -29,11 +24,12 @@ export async function startCheckout(
   form: CheckoutFormInput,
 ): Promise<CheckoutResult> {
   try {
-    const baseUrl = getBaseUrl()
-    if (!baseUrl) {
-      console.error('[checkout] 未設定 NEXT_PUBLIC_BASE_URL，停用結帳')
+    const env = checkCheckoutEnv()
+    if (!env.ok || !env.baseUrl) {
+      console.error('[checkout] 環境變數不完整，停用結帳：', env.problems.join('；'))
       return { ok: false, error: '目前暫停線上結帳，請稍後再試' }
     }
+    const baseUrl = env.baseUrl
 
     const store = await getOrderStore()
     if (!store) return { ok: false, error: '目前暫停線上結帳，請稍後再試' }

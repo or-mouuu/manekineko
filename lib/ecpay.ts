@@ -37,11 +37,11 @@ export function verifyCheckMacValue(
   params: Record<string, string>,
   expected: string,
 ): boolean {
-  const computed = createCheckMacValue(
-    params,
-    process.env.ECPAY_HASH_KEY!,
-    process.env.ECPAY_HASH_IV!,
-  )
+  const hashKey = process.env.ECPAY_HASH_KEY
+  const hashIV = process.env.ECPAY_HASH_IV
+  // 未設定金鑰時一律驗證失敗，避免以字串 "undefined" 計算出可被偽造的檢查碼
+  if (!hashKey || !hashIV) return false
+  const computed = createCheckMacValue(params, hashKey, hashIV)
   return timingSafeEqualHex(computed, String(expected ?? '').toUpperCase())
 }
 
