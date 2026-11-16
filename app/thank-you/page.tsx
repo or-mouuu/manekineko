@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { getOrderStore, type Order } from '@/lib/orders'
+import { getOrderStore, SHIPPING_METHOD_LABEL, type Order } from '@/lib/orders'
 import ClearCartOnPaid from '@/components/ClearCartOnPaid'
 
 export const metadata: Metadata = { title: '訂單狀態', robots: { index: false } }
@@ -50,7 +50,11 @@ export default async function ThankYouPage({ searchParams }: PageProps) {
               付款已完成，我們會親手包裝後寄出。
             </p>
             <p className="text-xs text-charcoal/50 mb-1">訂單編號：{order.merchantTradeNo}</p>
-            <p className="text-xs text-charcoal/50 mb-8">金額：NT$ {order.total.toLocaleString()}（售價已含運）</p>
+            <p className="text-xs text-charcoal/50 mb-1">金額：NT$ {order.total.toLocaleString()}（售價已含運）</p>
+            <p className="text-xs text-charcoal/50 mb-8">
+              配送方式：{SHIPPING_METHOD_LABEL[order.shipping.method]}
+              {order.shipmentStatus === '已出貨' && order.trackingNo ? `｜已出貨，寄件單號 ${order.trackingNo}` : ''}
+            </p>
             <p className="text-xs text-charcoal/60 mb-10 leading-loose">
               如有任何問題請來信 {contact}
             </p>

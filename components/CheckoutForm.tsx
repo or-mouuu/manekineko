@@ -74,9 +74,23 @@ export default function CheckoutForm({ value, onChange, errors }: Props) {
       </fieldset>
 
       {method === 'seven' && (
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <Field label="門市名稱" name="storeName" value={value} onChange={onChange} error={errors.storeName} placeholder="例如：○○門市" />
-          <Field label="店號（6 碼）" name="storeId" value={value} onChange={onChange} error={errors.storeId} placeholder="可於 7-ELEVEN 門市查詢網站查到" />
+        <div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <Field label="門市名稱" name="storeName" value={value} onChange={onChange} error={errors.storeName} placeholder="例如：○○門市" />
+            <Field label="店號（6 碼）" name="storeId" value={value} onChange={onChange} error={errors.storeId} placeholder="例如：123456" />
+          </div>
+          <p className="text-xs text-charcoal/50 mt-2">
+            不知道店號？可到
+            <a
+              href="https://emap.pcsc.com.tw/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-gold mx-1"
+            >
+              7-ELEVEN 門市查詢
+            </a>
+            查詢門市名稱與店號。
+          </p>
         </div>
       )}
       {method === 'post' && (

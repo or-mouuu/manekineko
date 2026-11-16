@@ -12,7 +12,7 @@ function shipDeadlineText(): string | null {
   return Number.isInteger(n) && n > 0 ? `付款後 ${n} 個工作天內` : null
 }
 
-function shippingDetail(o: Order): string {
+export function shippingDetail(o: Order): string {
   const s = o.shipping
   if (s.method === 'seven') return `7-ELEVEN 取貨：${s.storeName ?? ''}（店號 ${s.storeId ?? ''}）`
   return `郵局寄送：${s.zip ?? ''} ${s.address ?? ''}`
@@ -58,6 +58,7 @@ export function ownerEmail(o: Order): EmailContent {
     `姓名：${o.recipient.name}　手機：${o.recipient.phone}　Email：${o.recipient.email}`,
     `配送：${shippingDetail(o)}`,
     `備註：${o.recipient.note || '無'}`,
+    `出貨狀態：${o.shipmentStatus ?? '未出貨'}　寄件單號：${o.trackingNo || '（尚未填寫）'}`,
     '',
     deadline ? `出貨期限：${deadline}` : null,
     '出貨後請在 Notion 訂單填寫「出貨狀態」與「寄件單號」。',
